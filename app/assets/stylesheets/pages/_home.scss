@@ -3,16 +3,42 @@
 
 .hero-section {
   min-height: 90vh;
-  // Overlay oscuro + imagen de fondo abstracta/tecnológica
-  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(12, 12, 28, 0.9) 100%),
-              url("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1920&auto=format&fit=crop") center/cover no-repeat;
   position: relative;
+  padding-top: 5rem;
+  overflow: hidden;
+  background-color: #000000;
+  background-image:
+    // 1. Gradiente inferior (negro abajo -> transparente arriba)
+    linear-gradient(
+      0deg,
+      #000000 0%,
+      rgba(0, 0, 0, 0.72) 22%,
+      rgba(0, 0, 0, 0) 55%
+    ),
+    // 2. Gradiente lateral (negro a la izquierda -> transparente a la derecha)
+    linear-gradient(
+      90deg,
+      #000000 0%,
+      #000000 38%,
+      rgba(0, 0, 0, 0.2) 58%,
+      rgba(10, 12, 26, 0) 100%
+    ),
+    // 3. Imagen de fondo
+    url("https://pymia.agency/wp-content/uploads/2024/02/GettyImages-1487864067-scaled.webp");
+  background-size: cover, cover, 61% auto;
+  background-position: center, center, right -24% top 0%;
+  background-repeat: no-repeat, no-repeat, no-repeat;
 }
+
+
+
 
 // Título impactante
 .hero-title {
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+    font-size: 5.4rem; // Prueba con 3.5rem, 4rem o 64px para letras más grandes
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+
 }
 
 // Subtítulo con degradado de color (Verde/Azul IA)

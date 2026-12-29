@@ -1,5 +1,12 @@
 .navbar-lewagon {
   justify-content: space-between;
+  background-color: transparent; // Fondo 100% transparente
+  // Agrega esto si quieres que flote sobre la imagen del Hero: 
+  position: absolute; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  z-index: 100; // Asegura que quede por encima del contenido 
 }
 
 .navbar-lewagon .navbar-collapse {
@@ -7,7 +14,8 @@
 }
 
 .navbar-lewagon .navbar-brand img {
-  width: 120px;
+  width: 180px;
+  padding-left: 3rem;
 }
 
 .navbar-lewagon .nav-link.btn-contact-nav {
