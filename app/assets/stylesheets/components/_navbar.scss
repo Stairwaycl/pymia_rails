@@ -1,6 +1,5 @@
 .navbar-lewagon {
   justify-content: space-between;
-  background: white;
 }
 
 .navbar-lewagon .navbar-collapse {
@@ -8,5 +7,26 @@
 }
 
 .navbar-lewagon .navbar-brand img {
-  width: 40px;
+  width: 120px;
+}
+
+.navbar-lewagon .nav-link.btn-contact-nav {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 2rem;
+  padding: 0.375rem 0.9rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: #0d6efd; // azul Bootstrap; cámbialo si usas otro tono
+    border-color: #0d6efd;
+    color: #ffffff;
+  }
+}
+
+// Ajusta el tamaño de la letra y el grosor aquí 
+.nav-link { font-size: 1.1rem; // O prueba con 18px, 1.2rem, etc. 
+font-weight: 500; // Opcional: para darle un poco más de grosor 
 }
