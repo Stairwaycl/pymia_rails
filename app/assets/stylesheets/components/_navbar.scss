@@ -1,12 +1,28 @@
+// Estilos del Navbar con comportamiento inteligente al scroll
+
 .navbar-lewagon {
   justify-content: space-between;
-  background-color: transparent; // Fondo 100% transparente
-  // Agrega esto si quieres que flote sobre la imagen del Hero: 
-  position: absolute; 
-  top: 0; 
-  left: 0; 
-  width: 100%; 
-  z-index: 100; // Asegura que quede por encima del contenido 
+  position: fixed; // Fijado en la parte superior
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030; // Asegura que esté por encima de cualquier otro contenido
+  background-color: transparent;
+
+  // Transición suave al esconderse / aparecer y al cambiar de fondo
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, backdrop-filter 0.3s ease;
+
+  // Clase que se activa al bajar por la página (Oculta el Navbar)
+  &.navbar-hidden {
+    transform: translateY(-100%);
+  }
+
+  // Clase que se activa al hacer scroll (Añade fondo oscuro translúcido)
+  &.navbar-scrolled {
+    background-color: rgba(0, 0, 0, 0.85) !important;
+    backdrop-filter: blur(12px); // Efecto cristal difuminado
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
 }
 
 .navbar-lewagon .navbar-collapse {
@@ -15,7 +31,7 @@
 
 .navbar-lewagon .navbar-brand img {
   width: 180px;
-  padding-left: 3rem;
+  padding-left: 1.5rem;
 }
 
 .navbar-lewagon .nav-link.btn-contact-nav {
@@ -28,13 +44,13 @@
 
   &:hover,
   &:focus-visible {
-    background-color: #0d6efd; // azul Bootstrap; cámbialo si usas otro tono
+    background-color: #0d6efd;
     border-color: #0d6efd;
     color: #ffffff;
   }
 }
 
-// Ajusta el tamaño de la letra y el grosor aquí 
-.nav-link { font-size: 1.1rem; // O prueba con 18px, 1.2rem, etc. 
-font-weight: 500; // Opcional: para darle un poco más de grosor 
+.nav-link {
+  font-size: 1.1rem;
+  font-weight: 500;
 }

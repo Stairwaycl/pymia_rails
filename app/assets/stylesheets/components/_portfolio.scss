@@ -1,17 +1,110 @@
-// Estilos del Portafolio
+// ==========================================================================
+// Estilos del Portafolio PymIA (Showcase Zig-Zag & Tarjetas de Proyectos)
+// ==========================================================================
+
+// 1. Sección Principal del Portafolio Showcase (Zig-Zag)
+.portfolio-showcase-section {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  overflow-x: clip; // Evita scroll horizontal por los desplazamientos en escritorio
+}
+
+// Tarjeta individual para cada caso de éxito (Whitewall Media, Sunflower Studio, Nebu)
+.portfolio-showcase-item {
+  background: linear-gradient(145deg, #0d0f17 0%, #121624 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  transform-origin: center center;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+
+  // Móvil y tablet (< 992px): apilados sin inclinación fija, con leve movimiento en hover/focus
+  &:hover,
+  &:focus-within {
+    border-color: rgba(32, 201, 151, 0.35) !important;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65);
+    transform: translateY(-4px);
+
+    .portfolio-showcase-img {
+      transform: scale(1.04);
+    }
+  }
+
+  // Escritorio (>= 992px): alternancia izquierda/derecha + más padding y aire lateral
+  @media (min-width: 992px) {
+    padding: 3.5rem 4rem !important;
+
+    &--left {
+      margin-right: 3.5rem;
+      transform: rotate(-1.35deg) translateX(-0.5rem);
+
+      &:hover,
+      &:focus-within {
+        transform: rotate(-0.35deg) translateY(-6px) translateX(0.25rem);
+      }
+    }
+
+    &--right {
+      margin-left: 3.5rem;
+      transform: rotate(1.35deg) translateX(0.5rem);
+
+      &:hover,
+      &:focus-within {
+        transform: rotate(0.35deg) translateY(-6px) translateX(-0.25rem);
+      }
+    }
+  }
+}
+
+// Marco para la imagen del proyecto con altura fija responsiva
+.portfolio-img-container {
+  height: 320px;
+  background-color: #000000;
+  position: relative;
+
+  @media (min-width: 992px) {
+    height: 380px;
+  }
+}
+
+// Imagen del caso de éxito con zoom suave al pasar el cursor
+.portfolio-showcase-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+// --------------------------------------------------------------------------
+// 2. Tarjetas Tradicionales y Carrusel de Portafolio (Compatibilidad)
+// --------------------------------------------------------------------------
 .portfolio-section {
   position: relative;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .portfolio-card {
-  background-color: #0d0f17 !important; // Fondo oscuro sofisticado
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #0d0f17 !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+  }
+
+  .portfolio-img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+
   &:hover {
     transform: translateY(-8px);
-    border-color: rgba(13, 110, 253, 0.5) !important; // Borde azul sutil
+    border-color: rgba(13, 110, 253, 0.5) !important;
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
 
     .portfolio-img {
@@ -20,13 +113,9 @@
   }
 }
 
-.portfolio-img {
-  height: 220px;
-  object-fit: cover;
-  transition: transform 0.4s ease;
-}
-
-// Bloque compartido de métricas animadas (funciona en Portafolio y Capacidades)
+// --------------------------------------------------------------------------
+// 3. Métricas Destacadas del Portafolio
+// --------------------------------------------------------------------------
 .capabilities-metrics {
   background: linear-gradient(
     135deg,
@@ -43,90 +132,5 @@
 
   .metric-label {
     font-size: 1rem;
-  }
-}
-
-// Estilos de Nosotros y Capacidades
-.about-section,
-.capabilities-section {
-  position: relative;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-
-  .about-panel,
-  .capabilities-panel {
-    background: linear-gradient(160deg, rgba(255, 255, 255, 0.05) 0%, rgba(10, 12, 26, 0.92) 100%);
-  }
-
-  .about-cta,
-  .capabilities-cta {
-    border-radius: 0.5rem;
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-
-    .about-cta-icon,
-    .capabilities-cta-icon {
-      transition: transform 0.2s ease;
-    }
-
-    &:hover,
-    &:focus-visible {
-      background-color: #0d6efd;
-      border-color: #0d6efd;
-      color: #ffffff;
-
-      .capabilities-cta-icon {
-        transform: translateX(6px);
-      }
-
-      .about-cta-icon {
-        transform: translateY(3px);
-      }
-    }
-  }
-}
-
-.capabilities-section {
-  .capabilities-sticky {
-    position: sticky;
-    top: 6rem;
-  }
-
-  .capability-item {
-    background: rgba(255, 255, 255, 0.02);
-    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
-
-    &:hover {
-      background: rgba(255, 255, 255, 0.05);
-      border-color: rgba(13, 110, 253, 0.55) !important;
-      transform: translateX(4px);
-
-      .capability-arrow {
-        color: #6ea8fe !important;
-        transform: translateX(4px);
-      }
-    }
-  }
-
-  .capability-num {
-    color: #0d6efd;
-    min-width: 2rem;
-  }
-
-  .capability-title {
-    display: inline-block;
-    transition: color 0.2s ease;
-
-    &:hover {
-      color: #6ea8fe !important;
-    }
-  }
-
-  .capability-arrow {
-    transition: transform 0.2s ease, color 0.2s ease;
-  }
-
-  .capabilities-team-img {
-    max-height: 460px;
-    object-fit: cover;
-    object-position: center top;
   }
 }

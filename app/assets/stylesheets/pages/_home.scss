@@ -4,7 +4,8 @@
 .hero-section {
   min-height: 90vh;
   position: relative;
-  padding-top: 5rem;
+  padding-top: 6rem;
+  padding-bottom: 4rem;
   overflow: hidden;
   background-color: #000000;
   background-image:
@@ -23,34 +24,43 @@
       rgba(0, 0, 0, 0.2) 58%,
       rgba(10, 12, 26, 0) 100%
     ),
-    // 3. Imagen de fondo
+    // 3. Imagen de fondo de PymIA
     url("https://pymia.agency/wp-content/uploads/2024/02/GettyImages-1487864067-scaled.webp");
   background-size: cover, cover, 61% auto;
   background-position: center, center, right -24% top 0%;
   background-repeat: no-repeat, no-repeat, no-repeat;
 }
 
+// Insignia superior de categoría B2B
+.hero-badge {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #20c997;
+  border: 1px solid rgba(32, 201, 151, 0.3);
+  letter-spacing: 0.05em;
+}
 
-
-
-// Título impactante
+// Título principal con tamaño adaptable de gran impacto
 .hero-title {
-    font-size: 5.4rem; // Prueba con 3.5rem, 4rem o 64px para letras más grandes
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-
+  font-size: clamp(2.8rem, 5.5vw, 5.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
 
 // Subtítulo con degradado de color (Verde/Azul IA)
+.hero-subtitle {
+  font-size: clamp(1.4rem, 3vw, 2.4rem);
+}
+
 .text-gradient {
   background: linear-gradient(90deg, #20c997, #0d6efd);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-// Ancho óptimo de lectura para la descripción
+// Ancho máximo optimizado para lectura de la descripción
 .hero-description {
-  max-width: 620px;
+  max-width: 680px;
+  line-height: 1.5;
 }
 
 // Bloque 2: Fondo que cambia de tono al bajar por la página
@@ -58,4 +68,13 @@
   background-color: #0d0f17; // Tono azulado-oscuro en lugar de negro puro
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   transition: background-color 0.5s ease;
+}
+
+// Ajustes responsivos para dispositivos móviles (evita que la imagen se desplace demasiado en pantallas pequeñas)
+@media (max-width: 991.98px) {
+  .hero-section {
+    background-size: cover, cover, cover;
+    background-position: center, center, center;
+    padding-top: 5rem;
+  }
 }

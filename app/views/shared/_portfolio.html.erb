@@ -1,162 +1,187 @@
-<!-- Sección Portafolio / Casos de Éxito -->
-<section id="portafolio" class="portfolio-section py-5 bg-black">
+<!-- Sección Portafolio Showcase: Casos Destacados Zig-Zag -->
+<section id="portafolio" class="portfolio-showcase-section py-5 bg-black text-white">
   <div class="container py-4">
 
-    <!-- Métricas animadas con Stimulus -->
-    <div class="capabilities-metrics rounded-4 p-4 p-md-5 mb-5 border border-secondary-subtle"
+    <!-- Encabezado de la Sección -->
+    <div class="mb-5 text-center text-md-start">
+      <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider">Casos de Éxito</span>
+      <h2 class="display-5 fw-bold text-white mt-2 mb-0">
+        Transformaciones digitales que generan impacto
+      </h2>
+    </div>
+
+    <!-- Lista de Proyectos Destacados (Zig-Zag) -->
+    <div class="d-flex flex-column gap-5">
+
+      <!-- PROYECTO 1: Whitewall Media (Inclinado a la izquierda en PC) -->
+      <article class="portfolio-showcase-item portfolio-showcase-item--left rounded-4 p-4 p-sm-5 p-lg-5 bg-dark border border-secondary-subtle">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-6">
+            <div class="portfolio-img-container rounded-4 overflow-hidden shadow-lg">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop"
+                   alt="Whitewall Media Caso de Éxito PymIA"
+                   class="img-fluid portfolio-showcase-img">
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 text-start">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill fw-semibold">
+                Diseño & Desarrollo Web
+              </span>
+              <span class="text-secondary small">Año 2023</span>
+            </div>
+            <h3 class="display-6 fw-bold text-white mb-2">Whitewall Media</h3>
+            <p class="fs-5 text-gradient fw-semibold mb-3">Trascendiendo expectativas.</p>
+
+            <p class="text-secondary mb-4 lh-base">
+              Evolución integral de la marca para alinearse con las tendencias del mercado digital. Mediante investigación profunda y rediseño creativo, transformamos su narrativa visual y mensaje para conectar eficazmente con nuevos clientes B2B.
+            </p>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <div class="border-start border-primary ps-3">
+                  <span class="d-block text-white fw-bold">Desafío</span>
+                  <span class="small text-secondary">Conectar con audiencias contemporáneas.</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="border-start border-success ps-3">
+                  <span class="d-block text-white fw-bold">Resultado</span>
+                  <span class="small text-secondary">Mayor engagement y autoridad.</span>
+                </div>
+              </div>
+            </div>
+
+            <%= link_to "https://pymia.agency/portfolio/whitewall-media/", target: "_blank", rel: "noopener", class: "btn btn-outline-light rounded-pill px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2" do %>
+              <span>Visitar sitio web</span>
+              <i class="fa-solid fa-arrow-up-right-from-square small"></i>
+            <% end %>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROYECTO 2: Sunflower Studio (Inclinado a la derecha en PC) -->
+      <article class="portfolio-showcase-item portfolio-showcase-item--right rounded-4 p-4 p-sm-5 p-lg-5 bg-dark border border-secondary-subtle">
+        <div class="row align-items-center g-4 g-lg-5 flex-lg-row-reverse">
+          <div class="col-12 col-lg-6">
+            <div class="portfolio-img-container rounded-4 overflow-hidden shadow-lg">
+              <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=80&w=1000&auto=format&fit=crop"
+                   alt="Sunflower Studio Caso de Éxito PymIA"
+                   class="img-fluid portfolio-showcase-img">
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 text-start">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <span class="badge bg-info-subtle text-info px-3 py-2 rounded-pill fw-semibold">
+                Diseño Web & Portafolio
+              </span>
+              <span class="text-secondary small">Año 2024</span>
+            </div>
+            <h3 class="display-6 fw-bold text-white mb-2">Sunflower Studio</h3>
+            <p class="fs-5 text-gradient fw-semibold mb-3">Redefiniendo tu marca.</p>
+
+            <p class="text-secondary mb-4 lh-base">
+              Creación de una plataforma web artística y disruptiva. Superamos las limitaciones de diseño para estructurar un espacio digital visualmente fascinante, logrando el equilibrio perfecto entre estética elegante y navegabilidad intuitiva.
+            </p>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <div class="border-start border-info ps-3">
+                  <span class="d-block text-white fw-bold">Desafío</span>
+                  <span class="small text-secondary">Elegancia sin caos visual.</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="border-start border-success ps-3">
+                  <span class="d-block text-white fw-bold">Resultado</span>
+                  <span class="small text-secondary">Experiencia de usuario fluida.</span>
+                </div>
+              </div>
+            </div>
+
+            <%= link_to "https://sunflowerstudio.cl/", target: "_blank", rel: "noopener", class: "btn btn-outline-light rounded-pill px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2" do %>
+              <span>Visitar sitio web</span>
+              <i class="fa-solid fa-arrow-up-right-from-square small"></i>
+            <% end %>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROYECTO 3: Nebu (Inclinado a la izquierda en PC) -->
+      <article class="portfolio-showcase-item portfolio-showcase-item--left rounded-4 p-4 p-sm-5 p-lg-5 bg-dark border border-secondary-subtle">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-6">
+            <div class="portfolio-img-container rounded-4 overflow-hidden shadow-lg">
+              <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=1000&auto=format&fit=crop"
+                   alt="Nebu Cervecería Caso de Éxito PymIA"
+                   class="img-fluid portfolio-showcase-img">
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 text-start">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <span class="badge bg-warning-subtle text-warning px-3 py-2 rounded-pill fw-semibold">
+                Diseño Web & E-Commerce
+              </span>
+              <span class="text-secondary small">Año 2022</span>
+            </div>
+            <h3 class="display-6 fw-bold text-white mb-2">Nebu</h3>
+            <p class="fs-5 text-gradient fw-semibold mb-3">La cerveza no hace preguntas tontas.</p>
+
+            <p class="text-secondary mb-4 lh-base">
+              Desarrollo de una tienda en línea moderna para una cervecería artesanal. Diseñamos un e-commerce intuitivo que refleja la calidad premium de las bebidas y eleva las ventas digitales de la marca.
+            </p>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <div class="border-start border-warning ps-3">
+                  <span class="d-block text-white fw-bold">Desafío</span>
+                  <span class="small text-secondary">E-Commerce para ventas online.</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="border-start border-success ps-3">
+                  <span class="d-block text-white fw-bold">Resultado</span>
+                  <span class="small text-secondary">+ Engagement y presencia.</span>
+                </div>
+              </div>
+            </div>
+
+            <%= link_to "https://pymia.agency/portfolio/nebu/", target: "_blank", rel: "noopener", class: "btn btn-outline-light rounded-pill px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2" do %>
+              <span>Visitar sitio web</span>
+              <i class="fa-solid fa-arrow-up-right-from-square small"></i>
+            <% end %>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Barra de Métricas y Prueba Social -->
+    <div class="capabilities-metrics row g-4 rounded-4 p-4 p-md-5 mt-5 border border-secondary-subtle text-center text-md-start align-items-center"
          data-controller="metrics-counter">
-      <div class="row g-4 text-center text-md-start align-items-center">
-        <div class="col-12 col-md-4">
-          <div class="metric-value fw-bold text-white lh-1 mb-2"
-               data-metrics-counter-target="value"
-               data-target="260"
-               data-suffix="+"
-               data-duration="1400">0+</div>
-          <div class="metric-label text-secondary">Clientes Felices</div>
-        </div>
-        <div class="col-12 col-md-4">
-          <div class="metric-value fw-bold text-white lh-1 mb-2"
-               data-metrics-counter-target="value"
-               data-target="73"
-               data-suffix="%"
-               data-duration="1200">0%</div>
-          <div class="metric-label text-secondary">de las búsquedas comienzan sin visitar Google</div>
-        </div>
-        <div class="col-12 col-md-4">
-          <div class="metric-value fw-bold text-white lh-1 mb-2"
-               data-metrics-counter-target="value"
-               data-target="100"
-               data-final-text="GPT"
-               data-duration="900">0</div>
-          <div class="metric-label text-secondary">Ya recomienda empresas</div>
-        </div>
+      <div class="col-12 col-md-4">
+        <div class="metric-value fw-bold text-white lh-1 mb-2"
+             data-metrics-counter-target="value"
+             data-target="260"
+             data-suffix="+"
+             data-duration="1400">0+</div>
+        <div class="metric-label text-secondary small text-uppercase tracking-wider">Clientes Felices</div>
       </div>
-    </div>
-
-    <!-- Encabezado con Controles del Carrusel -->
-    <div class="d-flex justify-content-between align-items-end mb-4">
-      <div>
-        <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider">Portafolio</span>
-        <h2 class="display-6 fw-bold text-white mb-0">Casos de Éxito y Proyectos</h2>
+      <div class="col-12 col-md-4 border-md-start border-secondary-subtle ps-md-4">
+        <div class="metric-value fw-bold text-white lh-1 mb-2"
+             data-metrics-counter-target="value"
+             data-target="73"
+             data-suffix="%"
+             data-duration="1200">0%</div>
+        <div class="metric-label text-secondary small text-uppercase tracking-wider">de las búsquedas comienzan sin visitar Google</div>
       </div>
-
-      <!-- Botones de Navegación -->
-      <div class="d-flex gap-2">
-        <button class="btn btn-outline-light rounded-circle p-2 d-flex align-items-center justify-content-center"
-                style="width: 42px; height: 42px;"
-                type="button"
-                data-bs-target="#portfolioCarousel"
-                data-bs-slide="prev">
-          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-          <span class="visually-hidden">Anterior</span>
-        </button>
-        <button class="btn btn-outline-light rounded-circle p-2 d-flex align-items-center justify-content-center"
-                style="width: 42px; height: 42px;"
-                type="button"
-                data-bs-target="#portfolioCarousel"
-                data-bs-slide="next">
-          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-          <span class="visually-hidden">Siguiente</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Carrusel de Múltiples Items -->
-    <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-inner">
-
-        <!-- SLIDE 1 (Primer grupo de 3 proyectos) -->
-        <div class="carousel-item active">
-          <div class="row g-4">
-
-            <!-- Proyecto 1 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Proyecto 1" decoding="async">
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge bg-primary-subtle text-primary mb-2 align-self-start">SEO & IA B2B</span>
-                  <h4 class="card-title fw-bold">Optimización GEO para SaaS</h4>
-                  <p class="card-text text-secondary fs-6">Aumento del +240% en clientes calificados mediante posicionamiento en motores de respuesta IA.</p>
-                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
-                </div>
-              </div>
-            </div>
-
-            <!-- Proyecto 2 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Proyecto 2" decoding="async">
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge bg-success-subtle text-success mb-2 align-self-start">Automatización</span>
-                  <h4 class="card-title fw-bold">Generación de Leads B2B</h4>
-                  <p class="card-text text-secondary fs-6">Flujo automatizado de prospectos conectado con ChatGPT y CRM empresarial.</p>
-                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
-                </div>
-              </div>
-            </div>
-
-            <!-- Proyecto 3 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Proyecto 3" decoding="async">
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge bg-info-subtle text-info mb-2 align-self-start">Diseño Web</span>
-                  <h4 class="card-title fw-bold">Plataforma Fintech B2B</h4>
-                  <p class="card-text text-secondary fs-6">Rediseño UX/UI enfocado en velocidad de conversión y posicionamiento orgánico.</p>
-                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- SLIDE 2 (Segundo grupo de 3 proyectos - sin personas) -->
-        <div class="carousel-item">
-          <div class="row g-4">
-
-            <!-- Proyecto 4 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Agencia de Consultoría" loading="lazy" decoding="async">
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge bg-warning-subtle text-warning mb-2 align-self-start">Estrategia IA</span>
-                  <h4 class="card-title fw-bold">Agencia de Consultoría</h4>
-                  <p class="card-text text-secondary fs-6">Estrategia multicanal de posicionamiento y recomendación en IA generativa.</p>
-                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
-                </div>
-              </div>
-            </div>
-
-            <!-- Proyecto 5 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Empresa de Logística" loading="lazy" decoding="async">
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge bg-primary-subtle text-primary mb-2 align-self-start">SEO Avanzado</span>
-                  <h4 class="card-title fw-bold">Empresa de Logística</h4>
-                  <p class="card-text text-secondary fs-6">Dominio de palabras clave transaccionales B2B a nivel latinoamericano.</p>
-                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
-                </div>
-              </div>
-            </div>
-
-            <!-- Proyecto 6 -->
-            <div class="col-12 col-md-6 col-lg-4">
-              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Empresa de Software" loading="lazy" decoding="async">
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge bg-success-subtle text-success mb-2 align-self-start">IA & Analytics</span>
-                  <h4 class="card-title fw-bold">Empresa de Software</h4>
-                  <p class="card-text text-secondary fs-6">Integración de analítica predictiva para optimizar el ciclo de venta.</p>
-                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
+      <div class="col-12 col-md-4 border-md-start border-secondary-subtle ps-md-4">
+        <div class="metric-value fw-bold text-gradient lh-1 mb-2"
+             data-metrics-counter-target="value"
+             data-target="100"
+             data-final-text="GPT"
+             data-duration="900">0</div>
+        <div class="metric-label text-secondary small text-uppercase tracking-wider">Ya recomienda empresas</div>
       </div>
     </div>
 

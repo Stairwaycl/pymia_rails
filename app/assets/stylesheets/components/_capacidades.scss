@@ -1,0 +1,45 @@
+// Estilos exclusivos para la sección de Capacidades y 5 Pilares
+
+.capabilities-section {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+// Tarjetas individuales de los 5 pilares (01 - 05)
+.capability-card {
+  background-color: #0d0f17;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateX(6px);
+    border-color: rgba(32, 201, 151, 0.4) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+}
+
+// Número de pilar destacado con tipografía limpia
+.capability-num {
+  font-family: var(--bs-font-monospace, monospace);
+  min-width: 2.2rem;
+}
+
+// Badges descriptivas de cada capacidad
+.capability-badge {
+  background-color: rgba(255, 255, 255, 0.04);
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+}
+
+// Panel lateral de Metodología PymIA y Ventaja Competitiva
+.capabilities-panel {
+  background: linear-gradient(145deg, #0d0f17 0%, #121624 100%) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+// Utilidad responsiva para separadores en la barra de métricas
+@media (min-width: 768px) {
+  .border-start-md {
+    border-left: 1px solid rgba(255, 255, 255, 0.1) !important;
+  }
+}

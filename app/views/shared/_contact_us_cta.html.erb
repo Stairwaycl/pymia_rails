@@ -1,0 +1,73 @@
+<!-- Sección Contacto / CTA Final -->
+<section id="contacto" class="cta-section py-5 bg-black text-white">
+  <div class="container py-4 py-lg-5">
+    <div class="cta-card rounded-4 p-4 p-md-5 p-lg-6 border border-secondary-subtle">
+      <div class="row g-4 g-lg-5 align-items-center">
+
+        <!-- Columna izquierda: copy comercial -->
+        <div class="col-12 col-lg-7">
+          <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider">Hablemos</span>
+          <h2 class="display-5 fw-bold text-white mt-2 mb-3">
+            Lleva tu marca a donde hoy se toman las decisiones
+          </h2>
+          <p class="text-secondary fs-5 lh-lg mb-4" style="max-width: 54ch;">
+            Agenda una sesión estratégica o completa el formulario comercial para revisar tu posicionamiento en SEO,
+            GEO, automatización y captación de clientes.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <%= link_to "https://pymia.agency/contact-us/",
+                        class: "btn btn-primary btn-lg cta-btn-primary px-4 py-3 d-inline-flex align-items-center gap-2",
+                        target: "_blank",
+                        rel: "noopener" do %>
+              <span>Completar formulario comercial</span>
+              <i class="fa-solid fa-arrow-up-right-from-square cta-icon" aria-hidden="true"></i>
+            <% end %>
+
+            <%= link_to "#capacidades",
+                        class: "btn btn-outline-light btn-lg cta-btn-secondary px-4 py-3 d-inline-flex align-items-center gap-2" do %>
+              <span>Revisar capacidades</span>
+              <i class="fa-solid fa-arrow-up cta-icon" aria-hidden="true"></i>
+            <% end %>
+          </div>
+        </div>
+
+        <!-- Columna derecha: tarjeta de agenda / contacto directo -->
+        <div class="col-12 col-lg-5">
+          <div class="cta-side-panel rounded-4 p-4 p-md-5 border border-secondary-subtle">
+            <div class="d-flex align-items-center gap-2 text-primary fw-semibold small text-uppercase mb-3">
+              <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+              <span>Diagnóstico inicial</span>
+            </div>
+
+            <h3 class="h4 fw-bold text-white mb-3">¿Qué revisamos en la llamada?</h3>
+
+            <ul class="list-unstyled d-flex flex-column gap-3 text-secondary mb-4">
+              <li class="d-flex align-items-start gap-2">
+                <i class="fa-solid fa-check text-primary mt-1" aria-hidden="true"></i>
+                <span>Visibilidad actual en Google, ChatGPT, Gemini y motores de IA.</span>
+              </li>
+              <li class="d-flex align-items-start gap-2">
+                <i class="fa-solid fa-check text-primary mt-1" aria-hidden="true"></i>
+                <span>Fricciones en tu embudo comercial, CRM o sitio web.</span>
+              </li>
+              <li class="d-flex align-items-start gap-2">
+                <i class="fa-solid fa-check text-primary mt-1" aria-hidden="true"></i>
+                <span>Prioridades de ejecución para los próximos 90 días.</span>
+              </li>
+            </ul>
+
+            <%= link_to "https://pymia.agency/contact-us/",
+                        class: "btn btn-outline-light w-100 py-2 d-inline-flex align-items-center justify-content-center gap-2",
+                        target: "_blank",
+                        rel: "noopener" do %>
+              <span>Agendar reunión</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            <% end %>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

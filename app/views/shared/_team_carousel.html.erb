@@ -1,5 +1,6 @@
 <!-- Sección Equipo: Grid 4 columnas en escritorio / Carrusel 1 persona en tablet y móvil -->
 <section id="equipo" class="team-section py-5 bg-black text-white">
+
   <div class="container py-4">
 
     <% team_members = [
@@ -29,8 +30,8 @@
       }
     ] %>
 
-    <!-- Encabezado (controles del carrusel solo visibles en tablet y móvil) -->
-    <div class="d-flex justify-content-between align-items-end mb-4">
+    <!-- Encabezado + controles del carrusel (solo tablet y móvil) -->
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
       <div>
         <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider">Equipo</span>
         <h2 class="display-6 fw-bold text-white mb-0">Liderazgo y Especialistas</h2>
@@ -54,6 +55,22 @@
           <span class="visually-hidden">Siguiente</span>
         </button>
       </div>
+    </div>
+
+    <!-- Descripción del equipo bajo Liderazgo y Especialistas -->
+    <div class="mb-5" style="max-width: 72ch;">
+      <p class="text-light fs-5 lh-lg mb-3">
+        Conozca a las personas talentosas que forman el latido del corazón. Cada miembro de nuestro equipo aporta una
+        combinación única de creatividad, experiencia y pasión.
+      </p>
+      <p class="text-secondary fs-6 lh-lg mb-3">
+        Juntos, colaboramos a la perfección para transformar ideas en estrategias digitales de alto impacto y
+        resultados medibles.
+      </p>
+      <p class="text-secondary fs-6 lh-lg mb-0">
+        Juntos, colaboramos a la perfección para transformar ideas en diseños cautivadores que resuenan en audiencias
+        de todo el mundo. Conozca los rostros detrás del arte que impulsa el éxito de nuestra agencia.
+      </p>
     </div>
 
     <!-- ESCRITORIO (>= lg): Grid de 4 columnas iguales (col-lg-3) -->
