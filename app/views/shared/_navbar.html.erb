@@ -9,7 +9,7 @@
     </button>
 
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto align-items-center gap-5">
+      <ul class="navbar-nav ms-auto align-items-center gap-lg-4 gap-sm-3">
         <% if user_signed_in? %>
           <li class="nav-item active">
             <%= link_to "Home", "#", class: "nav-link" %>
@@ -31,9 +31,51 @@
           <li class="nav-item">
             <%= link_to "Servicios", current_page?(root_path) ? "#capacidades" : root_path(anchor: "capacidades"), class: "nav-link text-white" %>
           </li>
-          <li class="nav-item">
-            <%= link_to "Proyectos", current_page?(root_path) ? "#portafolio" : root_path(anchor: "portafolio"), class: "nav-link text-white" %>
+
+          <!-- Dropdown: Proyectos & Herramientas B2B -->
+          <li class="nav-item dropdown">
+            <a class="nav-link text-white dropdown-toggle"
+               href="#"
+               id="proyectosDropdown"
+               role="button"
+               data-bs-toggle="dropdown"
+               aria-expanded="false">
+              Proyectos
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end shadow-lg border border-secondary-subtle" aria-labelledby="proyectosDropdown">
+              <li>
+                <%= link_to current_page?(root_path) ? "#portafolio" : root_path(anchor: "portafolio"),
+                            class: "dropdown-item d-flex align-items-center gap-2 py-2" do %>
+                  <i class="fa-solid fa-folder-open text-secondary"></i>
+                  <span>Ver Portafolio</span>
+                <% end %>
+              </li>
+              <li><hr class="dropdown-divider border-secondary-subtle"></li>
+              <li class="dropdown-header text-uppercase small text-secondary fw-semibold">Herramientas B2B</li>
+              <li>
+                <%= link_to fuel_calculator_path,
+                            class: "dropdown-item d-flex align-items-center gap-2 py-2" do %>
+                  <i class="fa-solid fa-gas-pump text-primary"></i>
+                  <span>Calculadora Ahorro Combustible</span>
+                <% end %>
+              </li>
+              <li>
+                <%= link_to growth_simulator_path,
+                            class: "dropdown-item d-flex align-items-center gap-2 py-2" do %>
+                  <i class="fa-solid fa-chart-line text-success"></i>
+                  <span>Simulador de Crecimiento B2B</span>
+                <% end %>
+              </li>
+              <li>
+                <%= link_to ads_calculator_path,
+                            class: "dropdown-item d-flex align-items-center gap-2 py-2" do %>
+                  <i class="fa-solid fa-calculator text-warning"></i>
+                  <span>Calculadora Inversión Ads</span>
+                <% end %>
+              </li>
+            </ul>
           </li>
+
           <li class="nav-item">
             <%= link_to "PymIA OS", current_page?(root_path) ? "#pymia-os-teaser" : root_path(anchor: "pymia-os-teaser"), class: "nav-link text-white" %>
           </li>
