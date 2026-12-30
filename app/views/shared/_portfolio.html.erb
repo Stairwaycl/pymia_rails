@@ -1,0 +1,164 @@
+<!-- Sección Portafolio / Casos de Éxito -->
+<section id="portafolio" class="portfolio-section py-5 bg-black">
+  <div class="container py-4">
+
+    <!-- Métricas animadas con Stimulus -->
+    <div class="capabilities-metrics rounded-4 p-4 p-md-5 mb-5 border border-secondary-subtle"
+         data-controller="metrics-counter">
+      <div class="row g-4 text-center text-md-start align-items-center">
+        <div class="col-12 col-md-4">
+          <div class="metric-value fw-bold text-white lh-1 mb-2"
+               data-metrics-counter-target="value"
+               data-target="260"
+               data-suffix="+"
+               data-duration="1400">0+</div>
+          <div class="metric-label text-secondary">Clientes Felices</div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="metric-value fw-bold text-white lh-1 mb-2"
+               data-metrics-counter-target="value"
+               data-target="73"
+               data-suffix="%"
+               data-duration="1200">0%</div>
+          <div class="metric-label text-secondary">de las búsquedas comienzan sin visitar Google</div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="metric-value fw-bold text-white lh-1 mb-2"
+               data-metrics-counter-target="value"
+               data-target="100"
+               data-final-text="GPT"
+               data-duration="900">0</div>
+          <div class="metric-label text-secondary">Ya recomienda empresas</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Encabezado con Controles del Carrusel -->
+    <div class="d-flex justify-content-between align-items-end mb-4">
+      <div>
+        <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider">Portafolio</span>
+        <h2 class="display-6 fw-bold text-white mb-0">Casos de Éxito y Proyectos</h2>
+      </div>
+
+      <!-- Botones de Navegación -->
+      <div class="d-flex gap-2">
+        <button class="btn btn-outline-light rounded-circle p-2 d-flex align-items-center justify-content-center"
+                style="width: 42px; height: 42px;"
+                type="button"
+                data-bs-target="#portfolioCarousel"
+                data-bs-slide="prev">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="btn btn-outline-light rounded-circle p-2 d-flex align-items-center justify-content-center"
+                style="width: 42px; height: 42px;"
+                type="button"
+                data-bs-target="#portfolioCarousel"
+                data-bs-slide="next">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Carrusel de Múltiples Items -->
+    <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- SLIDE 1 (Primer grupo de 3 proyectos) -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+
+            <!-- Proyecto 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Proyecto 1" decoding="async">
+                <div class="card-body p-4 d-flex flex-column">
+                  <span class="badge bg-primary-subtle text-primary mb-2 align-self-start">SEO & IA B2B</span>
+                  <h4 class="card-title fw-bold">Optimización GEO para SaaS</h4>
+                  <p class="card-text text-secondary fs-6">Aumento del +240% en clientes calificados mediante posicionamiento en motores de respuesta IA.</p>
+                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
+                </div>
+              </div>
+            </div>
+
+            <!-- Proyecto 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Proyecto 2" decoding="async">
+                <div class="card-body p-4 d-flex flex-column">
+                  <span class="badge bg-success-subtle text-success mb-2 align-self-start">Automatización</span>
+                  <h4 class="card-title fw-bold">Generación de Leads B2B</h4>
+                  <p class="card-text text-secondary fs-6">Flujo automatizado de prospectos conectado con ChatGPT y CRM empresarial.</p>
+                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
+                </div>
+              </div>
+            </div>
+
+            <!-- Proyecto 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Proyecto 3" decoding="async">
+                <div class="card-body p-4 d-flex flex-column">
+                  <span class="badge bg-info-subtle text-info mb-2 align-self-start">Diseño Web</span>
+                  <h4 class="card-title fw-bold">Plataforma Fintech B2B</h4>
+                  <p class="card-text text-secondary fs-6">Rediseño UX/UI enfocado en velocidad de conversión y posicionamiento orgánico.</p>
+                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 2 (Segundo grupo de 3 proyectos - sin personas) -->
+        <div class="carousel-item">
+          <div class="row g-4">
+
+            <!-- Proyecto 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Agencia de Consultoría" loading="lazy" decoding="async">
+                <div class="card-body p-4 d-flex flex-column">
+                  <span class="badge bg-warning-subtle text-warning mb-2 align-self-start">Estrategia IA</span>
+                  <h4 class="card-title fw-bold">Agencia de Consultoría</h4>
+                  <p class="card-text text-secondary fs-6">Estrategia multicanal de posicionamiento y recomendación en IA generativa.</p>
+                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
+                </div>
+              </div>
+            </div>
+
+            <!-- Proyecto 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Empresa de Logística" loading="lazy" decoding="async">
+                <div class="card-body p-4 d-flex flex-column">
+                  <span class="badge bg-primary-subtle text-primary mb-2 align-self-start">SEO Avanzado</span>
+                  <h4 class="card-title fw-bold">Empresa de Logística</h4>
+                  <p class="card-text text-secondary fs-6">Dominio de palabras clave transaccionales B2B a nivel latinoamericano.</p>
+                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
+                </div>
+              </div>
+            </div>
+
+            <!-- Proyecto 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card portfolio-card h-100 bg-dark text-white border-0 rounded-4 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop" class="card-img-top portfolio-img" alt="Empresa de Software" loading="lazy" decoding="async">
+                <div class="card-body p-4 d-flex flex-column">
+                  <span class="badge bg-success-subtle text-success mb-2 align-self-start">IA & Analytics</span>
+                  <h4 class="card-title fw-bold">Empresa de Software</h4>
+                  <p class="card-text text-secondary fs-6">Integración de analítica predictiva para optimizar el ciclo de venta.</p>
+                  <%= link_to "Ver Caso →", "#", class: "text-decoration-none text-white fw-bold mt-auto pt-2" %>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>

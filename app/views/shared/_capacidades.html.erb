@@ -1,0 +1,132 @@
+<!-- Sección Capacidades / Quiénes Somos -->
+<section id="capacidades" class="capabilities-section py-5 bg-black text-white">
+
+
+  <div class="container py-4">
+
+    <!-- Encabezado principal -->
+    <div class="mb-5">
+      <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider">Quiénes Somos</span>
+      <h2 class="display-5 fw-bold text-white mt-2 mb-0" style="max-width: 18ch;">
+        El equipo que transforma estrategia en crecimiento
+      </h2>
+    </div>
+
+    <!-- Lista 01-05 + Ventaja competitiva -->
+    <div class="row g-4 g-lg-5 align-items-start mb-4">
+
+      <!-- Columna izquierda: 01 a 05 -->
+      <div class="col-12 col-lg-7">
+        <h3 class="h4 fw-bold text-white mb-4">Cómo impulsamos el crecimiento de tu empresa</h3>
+
+        <% capabilities = [
+          {
+            num: "01",
+            title: "Ecosistemas Digitales Inteligentes",
+            desc: "Construimos sitios web, landing pages y plataformas optimizadas para convertir visitantes en oportunidades comerciales.",
+            url: "https://pymia.agency/services/#services"
+          },
+          {
+            num: "02",
+            title: "SEO, GEO & Autoridad Digital",
+            desc: "Posicionamos empresas donde hoy se toman las decisiones: Google, ChatGPT, Gemini y los nuevos motores de IA. Combinamos SEO avanzado, GEO (Generative Engine Optimization), contenido estratégico y relaciones públicas digitales para aumentar la autoridad de la marca y generar visibilidad sostenible.",
+            url: "https://pymia.agency/services/#services"
+          },
+          {
+            num: "03",
+            title: "Automatización Comercial & CRM",
+            desc: "Transformamos visitas en oportunidades de negocio mediante embudos inteligentes, HubSpot, automatizaciones, bots conversacionales e Inteligencia Artificial. Diseñamos procesos que reducen el trabajo manual y permiten responder, clasificar y dar seguimiento a cada prospecto de forma automática.",
+            url: "#"
+          },
+          {
+            num: "04",
+            title: "Inteligencia Estratégica & Crecimiento",
+            desc: "Analizamos el mercado, la competencia y el comportamiento digital para descubrir oportunidades antes que los demás. Elaboramos auditorías estratégicas, estudios de posicionamiento, roadmaps de crecimiento y planes de acción orientados a aumentar la captación de clientes y fortalecer la ventaja competitiva de cada empresa.",
+            url: "#"
+          },
+          {
+            num: "05",
+            title: "Auditoría de Presencia Digital para IA",
+            desc: "Evaluamos cómo Google, ChatGPT, Gemini, Claude y otros motores de Inteligencia Artificial interpretan tu empresa. Identificamos brechas de posicionamiento, oportunidades comerciales y acciones prioritarias para que tu marca sea encontrada, recomendada y elegida en el nuevo ecosistema digital.",
+            url: "#"
+          }
+        ] %>
+
+        <div class="capability-list d-flex flex-column gap-3">
+          <% capabilities.each do |item| %>
+            <article class="capability-item rounded-4 p-4 border border-secondary-subtle">
+              <div class="d-flex align-items-center justify-content-between gap-3 mb-2">
+                <div class="d-flex align-items-baseline gap-3">
+                  <span class="capability-num fw-bold fs-4"><%= item[:num] %></span>
+                  <h4 class="h5 fw-bold mb-0">
+                    <%= link_to item[:title], item[:url], class: "capability-title text-white text-decoration-none" %>
+                  </h4>
+                </div>
+                <%= link_to item[:url], class: "capability-arrow text-secondary text-decoration-none", aria: { label: "Ver #{item[:title]}" } do %>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                <% end %>
+              </div>
+              <p class="text-secondary mb-0 ps-0 ps-sm-5 lh-base">
+                <%= item[:desc] %>
+              </p>
+            </article>
+          <% end %>
+        </div>
+
+        <div class="mt-4">
+          <%= link_to "#", class: "btn btn-outline-light capabilities-cta px-4 py-2 d-inline-flex align-items-center gap-2" do %>
+            <span>Nuestras Capacidades</span>
+            <i class="fa-solid fa-arrow-right capabilities-cta-icon" aria-hidden="true"></i>
+          <% end %>
+        </div>
+      </div>
+
+      <!-- Columna derecha: ventaja competitiva -->
+      <div class="col-12 col-lg-5">
+        <div class="capabilities-panel rounded-4 p-4 p-md-5 border border-secondary-subtle capabilities-sticky">
+          <h3 class="h3 fw-bold text-white mb-3">
+            Construimos ventaja competitiva en la era de la IA
+          </h3>
+          <p class="text-secondary lh-lg mb-0">
+            PymIA acompaña a empresas de Latinoamérica en la construcción de una presencia digital preparada para el
+            futuro. Desarrollamos estrategias de SEO, GEO, Inteligencia Artificial, automatización comercial y autoridad
+            digital para que nuestros clientes no solo aparezcan en los resultados de búsqueda, sino que sean
+            recomendados por Google, ChatGPT y los motores de IA que están redefiniendo cómo las personas descubren y
+            eligen empresas. Cada proyecto tiene un objetivo claro: generar más oportunidades comerciales, fortalecer la
+            marca y acelerar el crecimiento sostenible.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bloque inferior: foto vertical + equipo -->
+    <div class="row g-4 g-lg-5 align-items-center pt-4">
+      <div class="col-12 col-md-5 col-lg-4">
+        <div class="rounded-4 overflow-hidden border border-secondary-subtle">
+          <%= image_tag "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1000&auto=format&fit=crop",
+                        alt: "Equipo PymIA",
+                        class: "img-fluid w-100 capabilities-team-img",
+                        loading: "lazy",
+                        decoding: "async" %>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-7 col-lg-8">
+        <p class="text-light fs-5 lh-lg mb-3">
+          Conozca a las personas talentosas que forman el latido del corazón. Cada miembro de nuestro equipo aporta una
+          combinación única de creatividad, experiencia y pasión.
+        </p>
+        <p class="text-secondary fs-6 lh-lg mb-3">
+          Juntos, colaboramos a la perfección para transformar ideas en estrategias digitales de alto impacto y
+          resultados medibles.
+        </p>
+        <p class="text-secondary fs-6 lh-lg mb-0">
+          Juntos, colaboramos a la perfección para transformar ideas en diseños cautivadores que resuenan en audiencias
+          de todo el mundo. Conozca los rostros detrás del arte que impulsa el éxito de nuestra agencia.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>

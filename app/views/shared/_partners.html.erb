@@ -1,0 +1,45 @@
+<!-- Sección Partner Estratégico -->
+<section id="partner" class="partner-section py-5 bg-black text-white">
+  <div class="container py-4">
+    <div class="row align-items-center g-4 g-lg-5">
+
+      <!-- Columna izquierda: encabezado y descripción -->
+      <div class="col-12 col-lg-7">
+        <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider">Alianzas</span>
+        <h2 class="display-6 fw-bold text-white mt-1 mb-3">Conoce a Nuestro Partner</h2>
+
+        <p class="text-secondary fs-6 lh-lg mb-4">
+          Nos enorgullecemos de colaborar con socios que comparten nuestra visión de innovación y excelencia en el
+          marketing digital. Es por eso que estamos emocionados de presentarles a nuestro socio estratégico:
+          <strong class="text-white">El Papiro.cl</strong>
+        </p>
+
+        <%= link_to "Visitar El Papiro.cl",
+                    "https://www.elpapiro.cl",
+                    target: "_blank",
+                    rel: "nofollow noopener",
+                    class: "btn btn-outline-light partner-cta px-4 py-2 d-inline-flex align-items-center gap-2" %>
+      </div>
+
+      <!-- Columna derecha: tarjeta del logo/isotipo -->
+      <div class="col-12 col-lg-5">
+        <div class="partner-card rounded-4 p-4 p-md-5 text-center border border-secondary-subtle">
+          <%= link_to "https://www.elpapiro.cl",
+                      target: "_blank",
+                      rel: "nofollow noopener",
+                      class: "d-inline-flex flex-column align-items-center text-decoration-none gap-3" do %>
+            <%= image_tag "https://pymia.agency/wp-content/uploads/2024/05/ISO-naranja.png",
+                          alt: "Isotipo El Papiro.cl",
+                          class: "partner-logo img-fluid",
+                          width: 180,
+                          height: 180,
+                          loading: "lazy",
+                          decoding: "async" %>
+            <span class="h4 fw-bold text-white mb-0">El Papiro.cl</span>
+          <% end %>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

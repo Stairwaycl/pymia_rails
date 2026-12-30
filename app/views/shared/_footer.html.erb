@@ -1,0 +1,94 @@
+<!-- Footer PymIA -->
+<footer class="footer-section bg-black text-white pt-5 pb-4">
+  <div class="container">
+
+    <!-- Fila superior: logo, CTA "Hablemos" y redes -->
+    <div class="row g-4 g-lg-5 align-items-start pb-5 border-bottom border-secondary-subtle">
+
+      <!-- Logo -->
+      <div class="col-12 col-lg-4">
+        <%= link_to "https://pymia.agency/es/", class: "d-inline-block text-decoration-none" do %>
+          <%= image_tag "https://pymia.agency/wp-content/uploads/2023/12/pymia.svg",
+                        alt: "PymIA",
+                        class: "footer-logo img-fluid",
+                        width: 180,
+                        height: 72,
+                        decoding: "async" %>
+        <% end %>
+        <p class="text-secondary small mt-3 mb-0" style="max-width: 32ch;">
+          Estrategia digital, SEO, GEO y automatización comercial impulsada por Inteligencia Artificial.
+        </p>
+      </div>
+
+      <!-- CTA Hablemos -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="text-uppercase small text-secondary fw-semibold mb-2">¿Listo para escalar?</div>
+        <%= link_to "https://pymia.agency/contact-us/",
+                    class: "btn btn-outline-light footer-cta px-4 py-2 d-inline-flex align-items-center gap-2" do %>
+          <span>Hablemos</span>
+          <i class="fa-solid fa-arrow-up-right-from-square footer-cta-icon" aria-hidden="true"></i>
+        <% end %>
+      </div>
+
+      <!-- Redes sociales -->
+      <div class="col-12 col-sm-6 col-lg-4 text-lg-end">
+        <div class="text-uppercase small text-secondary fw-semibold mb-2">Síguenos</div>
+        <ul class="list-unstyled d-flex flex-wrap gap-3 justify-content-lg-end mb-0">
+          <li>
+            <%= link_to "#", class: "footer-link text-decoration-none d-inline-flex align-items-center gap-1" do %>
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              <span>Instagram</span>
+            <% end %>
+          </li>
+          <li>
+            <%= link_to "#", class: "footer-link text-decoration-none d-inline-flex align-items-center gap-1" do %>
+              <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+              <span>Facebook</span>
+            <% end %>
+          </li>
+          <li>
+            <%= link_to "#", class: "footer-link text-decoration-none d-inline-flex align-items-center gap-1" do %>
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            <% end %>
+          </li>
+          <li>
+            <%= link_to "#", class: "footer-link text-decoration-none d-inline-flex align-items-center gap-1" do %>
+              <i class="fa-brands fa-behance" aria-hidden="true"></i>
+              <span>Behance</span>
+            <% end %>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Navegación principal del footer -->
+    <nav aria-label="Navegación del pie de página" class="py-4 border-bottom border-secondary-subtle">
+      <ul class="nav justify-content-center gap-2 gap-md-4">
+        <li class="nav-item">
+          <%= link_to "Nosotros", "#nosotros", class: "nav-link footer-link px-2" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Servicios", "#capacidades", class: "nav-link footer-link px-2" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Proyectos", "#portafolio", class: "nav-link footer-link px-2" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Blog", "https://pymia.agency/es/blog-es/", class: "nav-link footer-link px-2" %>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Copyright y legales -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 pt-4 small text-secondary">
+      <div>2026 PymIA. All rights reserved.</div>
+      <div class="d-flex flex-wrap gap-4">
+        <%= link_to "Privacy Policy", "#", class: "footer-link text-decoration-none" %>
+        <%= link_to "Terms & Conditions", "#", class: "footer-link text-decoration-none" %>
+      </div>
+    </div>
+
+  </div>
+</footer>
