@@ -4,6 +4,7 @@ Rails.application.routes.draw do
   get "about", to: "pages#about"
   get "blog", to: "pages#blog"
   get "contacto", to: "pages#contact", as: :contact
+  get "pymia-os", to: "pages#pymia_os", as: :pymia_os
 
   # Herramientas & Simuladores B2B
   get "calculadora-ahorro-combustible", to: "pages#fuel_calculator", as: :fuel_calculator

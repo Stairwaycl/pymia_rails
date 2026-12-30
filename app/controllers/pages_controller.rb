@@ -1,6 +1,6 @@
 class PagesController < ApplicationController
   skip_before_action :authenticate_user!,
-                     only: %i[home about blog fuel_calculator growth_simulator ads_calculator contact]
+                     only: %i[home about blog fuel_calculator growth_simulator ads_calculator contact pymia_os]
 
   def home
   end
@@ -21,5 +21,8 @@ class PagesController < ApplicationController
   end
 
   def contact
+  end
+
+  def pymia_os
   end
 end
