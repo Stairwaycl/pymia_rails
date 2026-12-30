@@ -4,7 +4,10 @@
 
 .services-section {
   position: relative;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    linear-gradient(180deg, #ffffff 0%, #000000 9%) top / 100% 50% no-repeat,
+    linear-gradient(180deg, #000000 69%, #ffffff 108%) bottom/100% 50% no-repeat, #000000 !important;
+  border-top: none;
 }
 
 // Tarjeta individual de servicio

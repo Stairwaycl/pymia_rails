@@ -3,7 +3,23 @@
 // ==========================================================================
 
 .pymia-os-hero {
-  background: radial-gradient(circle at 50% 20%, rgba(13, 110, 253, 0.18) 0%, rgba(0, 0, 0, 1) 75%);
+  background: radial-gradient(circle at 75% 40%, rgba(13, 110, 253, 0.18) 0%, rgba(0, 0, 0, 1) 70%);
+}
+
+// Panel mockup flotante (Business Command Center) en el Hero
+.pymia-os__dashboard {
+  background: linear-gradient(145deg, #0d0f17 0%, #121624 100%);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+
+  @media (min-width: 992px) {
+    transform: perspective(1000px) rotateY(-4deg) rotateX(1deg);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+    &:hover {
+      transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-4px);
+      box-shadow: 0 30px 70px rgba(13, 110, 253, 0.22);
+    }
+  }
 }
 
 .max-w-720 {

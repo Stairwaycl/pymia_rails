@@ -1,26 +1,98 @@
-<!-- Hero de PymIA OS -->
+<!-- Hero de PymIA OS (Split: Texto a la izquierda + Command Center a la derecha) -->
 <section class="pymia-os-hero py-5 bg-black text-white position-relative overflow-hidden border-bottom border-secondary-subtle">
-  <div class="container py-5 text-center">
-    <span class="badge hero-badge text-uppercase mb-3 px-3 py-2 rounded-pill fw-semibold border border-primary-subtle text-primary bg-primary bg-opacity-10">
-      <i class="fa-solid fa-microchip me-1"></i> Inteligencia Artificial para Empresas
-    </span>
-    <h1 class="display-3 fw-bold text-white mb-3">
-      El sistema operativo inteligente para <span class="text-gradient">hacer crecer tu empresa</span>
-    </h1>
-    <p class="fs-5 text-secondary max-w-720 mx-auto mb-4">
-      PymIA OS conecta marketing, ventas, CRM, automatización, procesos e inteligencia artificial para ayudar a las pequeñas y medianas empresas a operar mejor, tomar decisiones más inteligentes y crecer con una estrategia clara.
-    </p>
-    <div class="d-flex flex-wrap justify-content-center gap-3">
-      <%= link_to contact_path, class: "btn btn-primary btn-lg rounded-pill px-4 py-3 fw-bold d-inline-flex align-items-center gap-2" do %>
-        <span>Solicitar una auditoría</span>
-        <i class="fa-solid fa-arrow-right"></i>
-      <% end %>
-      <a href="#como-funciona" class="btn btn-outline-light btn-lg rounded-pill px-4 py-3 fw-semibold">
-        Ver cómo funciona
-      </a>
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+
+      <!-- Columna Izquierda: Texto del Hero -->
+      <div class="col-12 col-lg-6 text-center text-lg-start">
+        <span class="badge hero-badge text-uppercase mb-3 px-3 py-2 rounded-pill fw-semibold border border-primary-subtle text-primary bg-primary bg-opacity-10">
+          <i class="fa-solid fa-microchip me-1"></i> Inteligencia Artificial para Empresas
+        </span>
+        <h1 class="display-4 fw-bold text-white mb-3">
+          El sistema operativo inteligente para <span class="text-gradient">hacer crecer tu empresa</span>
+        </h1>
+        <p class="fs-5 text-secondary mb-4">
+          PymIA OS conecta marketing, ventas, CRM, automatización, procesos e inteligencia artificial para ayudar a las pequeñas y medianas empresas a operar mejor, tomar decisiones más inteligentes y crecer con una estrategia clara.
+        </p>
+        <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+          <%= link_to contact_path, class: "btn btn-primary btn-lg rounded-pill px-4 py-3 fw-bold d-inline-flex align-items-center gap-2" do %>
+            <span>Solicitar una auditoría</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          <% end %>
+          <a href="#como-funciona" class="btn btn-outline-light btn-lg rounded-pill px-4 py-3 fw-semibold">
+            Ver cómo funciona
+          </a>
+        </div>
+      </div>
+
+      <!-- Columna Derecha: Mockup HTML del Business Command Center -->
+      <div class="col-12 col-lg-6">
+        <div class="pymia-os__dashboard rounded-4 p-4 border border-secondary-subtle shadow-lg">
+
+          <div class="pymia-os__dashboard-top d-flex align-items-center justify-content-between mb-3 pb-3 border-bottom border-secondary-subtle">
+            <div>
+              <span class="pymia-os__dashboard-label d-block text-gradient small fw-bold text-uppercase">
+                PymIA OS
+              </span>
+              <strong class="text-white fs-5">
+                Business Command Center
+              </strong>
+            </div>
+            <span class="pymia-os__status badge bg-success-subtle text-success rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2">
+              <span class="bg-success rounded-circle d-inline-block" style="width: 8px; height: 8px;"></span>
+              Activo
+            </span>
+          </div>
+
+          <div class="row g-2 mb-3">
+            <div class="col-6">
+              <article class="pymia-os__metric p-3 rounded-3 bg-black border border-secondary-subtle h-100">
+                <span class="text-secondary extra-small d-block">Leads del mes</span>
+                <strong class="h3 fw-bold text-white d-block my-1">42</strong>
+                <small class="text-success extra-small">+18% vs período anterior</small>
+              </article>
+            </div>
+            <div class="col-6">
+              <article class="pymia-os__metric p-3 rounded-3 bg-black border border-secondary-subtle h-100">
+                <span class="text-secondary extra-small d-block">Pipeline comercial</span>
+                <strong class="h3 fw-bold text-success d-block my-1">$24,8M</strong>
+                <small class="text-secondary extra-small">12 oportunidades activas</small>
+              </article>
+            </div>
+            <div class="col-6">
+              <article class="pymia-os__metric p-3 rounded-3 bg-black border border-secondary-subtle h-100">
+                <span class="text-secondary extra-small d-block">Automatizaciones</span>
+                <strong class="h3 fw-bold text-info d-block my-1">18</strong>
+                <small class="text-secondary extra-small">Procesos funcionando</small>
+              </article>
+            </div>
+            <div class="col-6">
+              <article class="pymia-os__metric p-3 rounded-3 bg-black border border-secondary-subtle h-100">
+                <span class="text-secondary extra-small d-block">Acciones sugeridas</span>
+                <strong class="h3 fw-bold text-warning d-block my-1">7</strong>
+                <small class="text-secondary extra-small">Prioridades por IA</small>
+              </article>
+            </div>
+          </div>
+
+          <div class="pymia-os__assistant p-3 rounded-3 bg-primary bg-opacity-10 border border-primary-subtle d-flex gap-3 align-items-start">
+            <span class="pymia-os__assistant-icon text-warning fs-5" aria-hidden="true">✦</span>
+            <div>
+              <small class="text-primary fw-bold text-uppercase d-block mb-1">Asistente ejecutivo</small>
+              <strong class="text-white d-block mb-1">¿Qué debería hacer hoy?</strong>
+              <p class="text-secondary small mb-0">
+                Contacta 3 oportunidades sin seguimiento, revisa la campaña con mayor costo por lead y prioriza la propuesta pendiente de mayor valor.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
+
 
 <!-- Business Command Center Interactive Simulation -->
 <section id="command-center" class="py-5 bg-black text-white border-bottom border-secondary-subtle">

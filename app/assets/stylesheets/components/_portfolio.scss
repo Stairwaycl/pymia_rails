@@ -117,12 +117,14 @@
 // 3. Métricas Destacadas del Portafolio
 // --------------------------------------------------------------------------
 .capabilities-metrics {
-  background: linear-gradient(
+  background-color: #0a0c1a;
+  background-image: linear-gradient(
     135deg,
-    rgba(13, 110, 253, 0.14) 0%,
-    rgba(10, 12, 26, 0.96) 58%,
-    rgba(255, 255, 255, 0.04) 100%
+    #11274a 0%,
+    #0a0c1a 58%,
+    #141826 100%
   );
+  border-color: rgba(255, 255, 255, 0.12) !important;
 
   .metric-value {
     font-size: clamp(2.75rem, 5vw, 4.5rem);
@@ -134,3 +136,4 @@
     font-size: 1rem;
   }
 }
+
