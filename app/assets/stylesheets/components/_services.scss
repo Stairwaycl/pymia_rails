@@ -1,0 +1,50 @@
+// ==========================================================================
+// Estilos para la sección de Servicios Tácticos (PymIA)
+// ==========================================================================
+
+.services-section {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+// Tarjeta individual de servicio
+.service-card {
+  background: linear-gradient(145deg, #0d0f17 0%, #121624 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+  .service-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .service-arrow {
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+
+  &:hover {
+    transform: translateY(-6px);
+    border-color: rgba(32, 201, 151, 0.4) !important; // Borde turquesa al pasar el cursor
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+
+    .service-arrow {
+      transform: translateX(4px);
+      color: #20c997 !important;
+    }
+  }
+}
+
+// Badge de color violeta personalizado para Social Media
+.bg-purple-subtle {
+  background-color: rgba(111, 66, 193, 0.15) !important;
+}
+
+.text-purple {
+  color: #a855f7 !important;
+}

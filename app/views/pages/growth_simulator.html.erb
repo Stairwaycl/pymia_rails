@@ -1,0 +1,329 @@
+<!-- Header del Simulador -->
+<section class="growth-sim-hero py-5 bg-black text-white position-relative overflow-hidden border-bottom border-secondary-subtle">
+  <div class="container py-4 text-center">
+    <span class="badge hero-badge text-uppercase mb-3 px-3 py-2 rounded-pill fw-semibold">
+      Herramienta de Inteligencia Comercial V2.0 — PymIA
+    </span>
+    <h1 class="display-4 fw-bold text-white mb-3">
+      Simulador de Crecimiento <span class="text-gradient">Comercial B2B</span>
+    </h1>
+    <p class="fs-5 text-secondary max-w-680 mx-auto mb-0">
+      Calcula cuánto invertir para generar leads, reuniones, propuestas y clientes, separando claramente marketing, ventas y rentabilidad económica.
+    </p>
+  </div>
+</section>
+
+<!-- Sección Interactiva con Stimulus JS -->
+<section class="py-5 bg-black text-white" data-controller="growth-simulator">
+  <div class="container py-3">
+    <div class="row g-4 g-lg-5">
+
+      <!-- COLUMNA IZQUIERDA: Configuración del Escenario Comercial -->
+      <div class="col-12 col-lg-5">
+        <div class="p-4 p-md-5 rounded-4 bg-dark border border-secondary-subtle shadow-lg">
+
+          <div class="d-flex align-items-center justify-content-between mb-4 pb-3 border-bottom border-secondary-subtle">
+            <div class="d-flex align-items-center gap-3">
+              <div class="rounded-circle bg-success bg-opacity-10 p-3 text-success fs-4">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <div>
+                <h2 class="h5 fw-bold text-white mb-0">Configura tu Escenario</h2>
+                <span class="extra-small text-secondary">Versión 2.0 PymIA OS</span>
+              </div>
+            </div>
+            <button class="btn btn-outline-secondary btn-sm rounded-pill text-white"
+                    data-action="click->growth-simulator#reset">
+              Restablecer
+            </button>
+          </div>
+
+          <form onsubmit="event.preventDefault();">
+
+            <!-- 1. OBJETIVO COMERCIAL -->
+            <h3 class="h6 fw-bold text-gradient text-uppercase tracking-wider mb-3">1. Objetivo Comercial</h3>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <label class="form-label text-white small mb-1">Clientes Nuevos Deseados</label>
+                <input type="number" class="form-control bg-black text-white border-secondary-subtle"
+                       value="4" min="1" step="1"
+                       data-growth-simulator-target="targetClients"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-6">
+                <label class="form-label text-white small mb-1">CPC Estimado (CLP)</label>
+                <input type="number" class="form-control bg-black text-white border-secondary-subtle"
+                       value="550" step="50"
+                       data-growth-simulator-target="cpc"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+            </div>
+
+            <!-- 2. EMBUDO DE MARKETING -->
+            <h3 class="h6 fw-bold text-gradient text-uppercase tracking-wider mb-3 pt-3 border-top border-secondary-subtle">2. Embudo de Marketing</h3>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <label class="form-label text-white small mb-1">Conversión Visita → Lead (%)</label>
+                <input type="number" class="form-control bg-black text-white border-secondary-subtle"
+                       value="4.7" step="0.1"
+                       data-growth-simulator-target="webCr"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-6">
+                <label class="form-label text-white small mb-1">Costos Extra Mkt (CLP)</label>
+                <input type="number" class="form-control bg-black text-white border-secondary-subtle"
+                       value="150000" step="50000"
+                       data-growth-simulator-target="extraMarketingCost"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+            </div>
+
+            <!-- 3. EMBUDO COMERCIAL -->
+            <h3 class="h6 fw-bold text-gradient text-uppercase tracking-wider mb-3 pt-3 border-top border-secondary-subtle">3. Embudo Comercial</h3>
+
+            <div class="row g-3 mb-4">
+              <div class="col-4">
+                <label class="form-label text-white extra-small mb-1">Lead → Reunion %</label>
+                <input type="number" class="form-control form-control-sm bg-black text-white border-secondary-subtle"
+                       value="40" step="5"
+                       data-growth-simulator-target="leadToMeeting"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-4">
+                <label class="form-label text-white extra-small mb-1">Reunion → Propuesta %</label>
+                <input type="number" class="form-control form-control-sm bg-black text-white border-secondary-subtle"
+                       value="70" step="5"
+                       data-growth-simulator-target="meetingToProposal"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-4">
+                <label class="form-label text-white extra-small mb-1">Propuesta → Cliente %</label>
+                <input type="number" class="form-control form-control-sm bg-black text-white border-secondary-subtle"
+                       value="30" step="5"
+                       data-growth-simulator-target="proposalToClient"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+            </div>
+
+            <!-- 4. VALOR ECONÓMICO DEL CLIENTE -->
+            <h3 class="h6 fw-bold text-gradient text-uppercase tracking-wider mb-3 pt-3 border-top border-secondary-subtle">4. Valor Económico del Cliente</h3>
+
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label class="form-label text-white small mb-1">Valor Contrato Inicial (CLP)</label>
+                <input type="number" class="form-control bg-black text-white border-secondary-subtle"
+                       value="1500000" step="100000"
+                       data-growth-simulator-target="contractValue"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-6">
+                <label class="form-label text-white small mb-1">Costo Impl. Directo (CLP)</label>
+                <input type="number" class="form-control bg-black text-white border-secondary-subtle"
+                       value="900000" step="50000"
+                       data-growth-simulator-target="directCost"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-4">
+                <label class="form-label text-white extra-small mb-1">MRR Recurrente</label>
+                <input type="number" class="form-control form-control-sm bg-black text-white border-secondary-subtle"
+                       value="0" step="50000"
+                       data-growth-simulator-target="mrr"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-4">
+                <label class="form-label text-white extra-small mb-1">Costo MRR</label>
+                <input type="number" class="form-control form-control-sm bg-black text-white border-secondary-subtle"
+                       value="0" step="25000"
+                       data-growth-simulator-target="mrrCost"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+              <div class="col-4">
+                <label class="form-label text-white extra-small mb-1">Retención (Meses)</label>
+                <input type="number" class="form-control form-control-sm bg-black text-white border-secondary-subtle"
+                       value="1" min="1" step="1"
+                       data-growth-simulator-target="retentionMonths"
+                       data-action="input->growth-simulator#calculate">
+              </div>
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA: Resultados, Embudo y Optimización -->
+      <div class="col-12 col-lg-7">
+        <div class="p-4 p-md-5 rounded-4 bg-dark border border-secondary-subtle shadow-lg h-100 d-flex flex-column justify-content-between">
+
+          <div>
+            <div class="d-flex align-items-center justify-content-between mb-4 pb-3 border-bottom border-secondary-subtle">
+              <div>
+                <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider d-block">Resultados del Algoritmo</span>
+                <h3 class="h4 fw-bold text-white mb-0">Inversión Recomendada & Rentabilidad</h3>
+              </div>
+              <span class="badge bg-success-subtle text-success px-3 py-2 rounded-pill">Simulador V2.0</span>
+            </div>
+
+            <!-- Bloque Destacado de Inversión y Facturación -->
+            <div class="row g-3 mb-4">
+              <!-- Inversión Publicitaria -->
+              <div class="col-12 col-md-6">
+                <div class="p-4 rounded-4 bg-black border border-success border-opacity-25 text-start h-100">
+                  <span class="text-secondary small text-uppercase tracking-wider d-block mb-1">Inversión Publicitaria Recomendada</span>
+                  <div class="display-6 fw-bold text-success mb-1" data-growth-simulator-target="adBudget">$557.244</div>
+                  <span class="extra-small text-secondary">Para captar los clientes objetivo del escenario.</span>
+                </div>
+              </div>
+
+              <!-- Facturación Esperada -->
+              <div class="col-12 col-md-6">
+                <div class="p-4 rounded-4 bg-black border border-primary border-opacity-25 text-start h-100">
+                  <span class="text-secondary small text-uppercase tracking-wider d-block mb-1">Facturación Esperada</span>
+                  <div class="display-6 fw-bold text-primary mb-1" data-growth-simulator-target="expectedRevenue">$6.000.000</div>
+                  <span class="extra-small text-secondary">Clientes objetivo × valor promedio por contrato.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Grilla Métrica Financiera -->
+            <div class="row g-2 text-center mb-4">
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">CAC Publicitario</span>
+                  <strong class="text-white small" data-growth-simulator-target="adCac">$139.311</strong>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">CAC Total</span>
+                  <strong class="text-white small" data-growth-simulator-target="totalCac">$176.811</strong>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">LTV Económico</span>
+                  <strong class="text-success small" data-growth-simulator-target="economicLtv">$600.000</strong>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">LTV / CAC</span>
+                  <strong class="text-warning small" data-growth-simulator-target="ltvCacRatio">3,4x</strong>
+                </div>
+              </div>
+
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Margen Contrato</span>
+                  <strong class="text-white small" data-growth-simulator-target="initialMarginPct">40%</strong>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Valor Propuestas</span>
+                  <strong class="text-white small" data-growth-simulator-target="proposalsValue">$20.000.000</strong>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">ROAS Inicial</span>
+                  <strong class="text-info small" data-growth-simulator-target="roas">10,8x</strong>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Recuperación CAC</span>
+                  <strong class="text-success small" data-growth-simulator-target="cacPayback">Inmediata</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Desglose de Embudos -->
+            <div class="row g-3 mb-4">
+              <!-- Embudo Marketing -->
+              <div class="col-12 col-md-6">
+                <div class="p-3 rounded-4 bg-black border border-secondary-subtle h-100">
+                  <h4 class="h6 fw-bold text-white text-uppercase tracking-wider mb-2">Embudo de Marketing</h4>
+                  <ul class="list-unstyled extra-small text-secondary mb-0">
+                    <li class="d-flex justify-content-between py-1 border-bottom border-secondary-subtle">
+                      <span>Visitas necesarias:</span>
+                      <strong class="text-white" data-growth-simulator-target="requiredVisits">1.013,2</strong>
+                    </li>
+                    <li class="d-flex justify-content-between py-1 border-bottom border-secondary-subtle">
+                      <span>Leads requeridos:</span>
+                      <strong class="text-white" data-growth-simulator-target="requiredLeads">47,6</strong>
+                    </li>
+                    <li class="d-flex justify-content-between py-1">
+                      <span>Costo por lead (CPL):</span>
+                      <strong class="text-success" data-growth-simulator-target="costPerLead">$11.702</strong>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Embudo Comercial -->
+              <div class="col-12 col-md-6">
+                <div class="p-3 rounded-4 bg-black border border-secondary-subtle h-100">
+                  <h4 class="h6 fw-bold text-white text-uppercase tracking-wider mb-2">Embudo Comercial</h4>
+                  <ul class="list-unstyled extra-small text-secondary mb-0">
+                    <li class="d-flex justify-content-between py-1 border-bottom border-secondary-subtle">
+                      <span>Reuniones agendadas:</span>
+                      <strong class="text-white" data-growth-simulator-target="requiredMeetings">19</strong>
+                    </li>
+                    <li class="d-flex justify-content-between py-1 border-bottom border-secondary-subtle">
+                      <span>Propuestas enviadas:</span>
+                      <strong class="text-white" data-growth-simulator-target="requiredProposals">13,3</strong>
+                    </li>
+                    <li class="d-flex justify-content-between py-1">
+                      <span>Clientes objetivo:</span>
+                      <strong class="text-warning" data-growth-simulator-target="targetClients">4</strong>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Diagnóstico y Sugerencias de Optimización -->
+            <div class="p-4 rounded-4 bg-black border border-secondary-subtle mb-3">
+              <h4 class="h6 fw-bold text-white text-uppercase tracking-wider mb-2">
+                <i class="fa-solid fa-lightbulb text-warning me-2"></i>Diagnóstico Comercial & Oportunidades
+              </h4>
+              <p class="small text-secondary mb-3" data-growth-simulator-target="diagnosisText">
+                Modelo saludable: La relación LTV/CAC es favorable. Existe base sólida para escalar la inversión.
+              </p>
+
+              <div class="d-flex flex-column gap-2 extra-small border-top border-secondary-subtle pt-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="text-secondary">Si mejoras la conversión web (+50%), ahorras aprox:</span>
+                  <strong class="text-success" data-growth-simulator-target="webCrOptSavings">$185.748</strong>
+                </div>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="text-secondary">Si mejoras el cierre de propuestas (+35%), ahorras aprox:</span>
+                  <strong class="text-success" data-growth-simulator-target="proposalOptSavings">$144.471</strong>
+                </div>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="text-secondary">Si reduces el CPC un 20%, la inversión baja en:</span>
+                  <strong class="text-success" data-growth-simulator-target="cpcOptSavings">$111.449</strong>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- CTA WhatsApp / Lead Magnet PymIA -->
+          <div class="p-3 rounded-4 bg-black border border-secondary-subtle text-center mt-2">
+            <a href="https://wa.me/56964421111" target="_blank" rel="noopener"
+               class="btn btn-success btn-sm w-100 fw-bold rounded-pill d-inline-flex align-items-center justify-content-center gap-2">
+              <i class="fa-brands fa-whatsapp fs-5"></i>
+              <span>Solicitar Análisis Comercial Personalizado por WhatsApp</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

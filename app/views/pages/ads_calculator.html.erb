@@ -1,0 +1,225 @@
+<!-- Header de la Herramienta -->
+<section class="ads-calc-hero py-5 bg-black text-white position-relative overflow-hidden border-bottom border-secondary-subtle">
+  <div class="container py-4 text-center">
+    <span class="badge hero-badge text-uppercase mb-3 px-3 py-2 rounded-pill fw-semibold">
+      Herramienta de Captación B2B — Sinergy Group & PymIA
+    </span>
+    <h1 class="display-4 fw-bold text-white mb-3">
+      Calculadora de Presupuesto e Inversión en <span class="text-gradient">Google & Meta Ads</span>
+    </h1>
+    <p class="fs-5 text-secondary max-w-680 mx-auto mb-0">
+      Simula el presupuesto mensual de pauta requerido para alcanzar tu meta de nuevos clientes enterprise, conectando conversión web, cierre comercial, CAC, ARR y LTV.
+    </p>
+  </div>
+</section>
+
+<!-- Sección Interactiva con Stimulus JS -->
+<section class="py-5 bg-black text-white" data-controller="ads-calculator">
+  <div class="container py-3">
+    <div class="row g-4 g-lg-5">
+
+      <!-- COLUMNA IZQUIERDA: Meta Comercial y Supuestos -->
+      <div class="col-12 col-lg-5">
+        <div class="p-4 p-md-5 rounded-4 bg-dark border border-secondary-subtle shadow-lg">
+
+          <div class="d-flex align-items-center gap-3 mb-4 pb-3 border-bottom border-secondary-subtle">
+            <div class="rounded-circle bg-warning bg-opacity-10 p-3 text-warning fs-4">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <div>
+              <h2 class="h4 fw-bold text-white mb-0">Variable Comercial Principal</h2>
+              <span class="small text-secondary">Ajusta la meta de captación mensual</span>
+            </div>
+          </div>
+
+          <form onsubmit="event.preventDefault();">
+
+            <!-- Meta de Clientes Nuevos Mensuales -->
+            <div class="mb-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <label for="clients-goal" class="form-label text-white fw-semibold mb-0">
+                  Clientes nuevos por mes:
+                </label>
+                <span class="badge bg-warning text-dark fs-6 px-3 py-1 rounded-pill fw-bold" data-ads-calculator-target="clientsGoalVal">3 clientes</span>
+              </div>
+              <input type="range"
+                     class="form-range custom-range-warning"
+                     id="clients-goal"
+                     min="1"
+                     max="10"
+                     value="3"
+                     data-ads-calculator-target="clientsGoal"
+                     data-action="input->ads-calculator#calculate">
+              <div class="d-flex justify-content-between text-secondary extra-small">
+                <span>1 cliente</span>
+                <span>10 clientes</span>
+              </div>
+            </div>
+
+            <!-- Supuestos Mercado B2B (Chile 2026) -->
+            <h3 class="h6 fw-bold text-white text-uppercase tracking-wider mb-3 pt-2 border-top border-secondary-subtle">
+              Supuestos de Conversión & Pauta (Chile 2026)
+            </h3>
+
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">CPC Promedio Pauta</span>
+                  <strong class="text-white small">$1.250 CLP</strong>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Conversión Web (CR)</span>
+                  <strong class="text-white small">2,0%</strong>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Cierre Comercial (Win Rate)</span>
+                  <strong class="text-white small">8,0%</strong>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">ARPU Anual Cliente</span>
+                  <strong class="text-warning small">$4,5MM CLP</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Requerimientos Intermedios de Tráfico -->
+            <div class="p-3 rounded-4 bg-black border border-secondary-subtle mt-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="small text-secondary">Leads mensuales requeridos:</span>
+                <strong class="text-white" data-ads-calculator-target="leadsRequired">38</strong>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="small text-secondary">Visitas mensuales requeridas:</span>
+                <strong class="text-white" data-ads-calculator-target="visitsRequired">1.875</strong>
+              </div>
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA: Resultados Financieros y Pipeline -->
+      <div class="col-12 col-lg-7">
+        <div class="p-4 p-md-5 rounded-4 bg-dark border border-secondary-subtle shadow-lg h-100 d-flex flex-column justify-content-between">
+
+          <div>
+            <div class="d-flex align-items-center justify-content-between mb-4 pb-3 border-bottom border-secondary-subtle">
+              <div>
+                <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider d-block">Resultados en Tiempo Real</span>
+                <h3 class="h4 fw-bold text-white mb-0">Modelo Financiero de Captación Enterprise</h3>
+              </div>
+              <span class="badge bg-warning-subtle text-warning px-3 py-2 rounded-pill">SaaS & B2B</span>
+            </div>
+
+            <!-- Totales Destacados -->
+            <div class="row g-3 mb-4">
+
+              <!-- Presupuesto Mensual Necesario -->
+              <div class="col-12 col-md-6">
+                <div class="p-4 rounded-4 bg-black border border-warning border-opacity-25 text-start h-100">
+                  <span class="text-secondary small text-uppercase tracking-wider d-block mb-1">Presupuesto Mensual Pauta</span>
+                  <div class="display-6 fw-bold text-warning mb-1" data-ads-calculator-target="monthlyBudget">$2.343.750</div>
+                  <span class="extra-small text-secondary">Tráfico calificado en Google Ads y LinkedIn Ads.</span>
+                </div>
+              </div>
+
+              <!-- Costo Adquisición (CAC) -->
+              <div class="col-12 col-md-6">
+                <div class="p-4 rounded-4 bg-black border border-info border-opacity-25 text-start h-100">
+                  <span class="text-secondary small text-uppercase tracking-wider d-block mb-1">CAC (Costo Adquisición)</span>
+                  <div class="display-6 fw-bold text-info mb-1" data-ads-calculator-target="cac">$781.250</div>
+                  <span class="extra-small text-secondary">Inversión de pauta por cliente captado.</span>
+                </div>
+              </div>
+
+              <!-- ARR Proyectado -->
+              <div class="col-6 col-md-4">
+                <div class="p-3 rounded-4 bg-black border border-success border-opacity-25">
+                  <span class="text-secondary extra-small text-uppercase d-block mb-1">Nuevo ARR Proyectado</span>
+                  <div class="h4 fw-bold text-success mb-0" data-ads-calculator-target="arrProjected">$13.500.000</div>
+                  <span class="extra-small text-white-50">Ingreso recurrente anual</span>
+                </div>
+              </div>
+
+              <!-- LTV Cliente Enterprise -->
+              <div class="col-6 col-md-4">
+                <div class="p-3 rounded-4 bg-black border border-primary border-opacity-25">
+                  <span class="text-secondary extra-small text-uppercase d-block mb-1">LTV Cliente Enterprise</span>
+                  <div class="h4 fw-bold text-primary mb-0" data-ads-calculator-target="ltv">$13.500.000</div>
+                  <span class="extra-small text-white-50">Valor de vida 3 años</span>
+                </div>
+              </div>
+
+              <!-- Ratio LTV/CAC -->
+              <div class="col-12 col-md-4">
+                <div class="p-3 rounded-4 bg-black border border-warning border-opacity-25">
+                  <span class="text-secondary extra-small text-uppercase d-block mb-1">Relación LTV / CAC</span>
+                  <div class="h4 fw-bold text-warning mb-0" data-ads-calculator-target="ltvCacRatio">17,28x</div>
+                  <span class="extra-small text-white-50">Cobertura de valor</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Pipeline Económico Anual Proyectado -->
+            <div class="p-4 rounded-4 bg-black border border-secondary-subtle mb-4">
+              <h4 class="h6 fw-bold text-white text-uppercase tracking-wider mb-3">Pipeline Económico Estimado (12 Meses)</h4>
+
+              <div class="row text-center g-2">
+                <div class="col-4">
+                  <span class="d-block text-secondary extra-small">Clientes al año</span>
+                  <strong class="text-white fs-5" data-ads-calculator-target="annualClients">36</strong>
+                </div>
+                <div class="col-4">
+                  <span class="d-block text-secondary extra-small">LTV Total Capturado</span>
+                  <strong class="text-success fs-5" data-ads-calculator-target="annualLtv">$486.000.000</strong>
+                </div>
+                <div class="col-4">
+                  <span class="d-block text-secondary extra-small">Pauta Anual Requerida</span>
+                  <strong class="text-warning fs-5" data-ads-calculator-target="annualBudget">$28.125.000</strong>
+                </div>
+              </div>
+            </div>
+
+            <p class="extra-small text-secondary lh-base mb-0">
+              <strong>Nota técnica:</strong> Este presupuesto considera exclusivamente la compra de tráfico calificado en Google Ads y LinkedIn Ads. No incluye fees de consultoría, desarrollo de landing pages, integración CRM ni optimización continua.
+            </p>
+
+          </div>
+
+          <!-- Bloque de Formulario para Consultoría -->
+          <div class="p-4 rounded-4 bg-black border border-secondary-subtle text-start mt-4">
+            <h5 class="h6 fw-bold text-white mb-2">Solicitar Plan de Medios y Estrategia de Captación</h5>
+            <p class="extra-small text-secondary mb-3">Recibe una propuesta técnica con arquitectura de campañas para Google Ads y LinkedIn Ads.</p>
+
+            <form class="row g-2">
+              <div class="col-12 col-md-4">
+                <input type="text" class="form-control form-control-sm bg-dark text-white border-secondary-subtle" placeholder="Tu Nombre" required>
+              </div>
+              <div class="col-12 col-md-4">
+                <input type="email" class="form-control form-control-sm bg-dark text-white border-secondary-subtle" placeholder="Email Corporativo" required>
+              </div>
+              <div class="col-12 col-md-4">
+                <input type="tel" class="form-control form-control-sm bg-dark text-white border-secondary-subtle" placeholder="Teléfono" required>
+              </div>
+              <div class="col-12 mt-2">
+                <button type="submit" class="btn btn-warning btn-sm w-100 fw-bold rounded-pill text-dark">
+                  Agendar Consultoría de Estrategia B2B
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

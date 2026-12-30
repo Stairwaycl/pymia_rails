@@ -2,6 +2,13 @@ Rails.application.routes.draw do
   devise_for :users
   root to: "pages#home"
   get "about", to: "pages#about"
+  get "blog", to: "pages#blog"
+  get "contacto", to: "pages#contact", as: :contact
+
+  # Herramientas & Simuladores B2B
+  get "calculadora-ahorro-combustible", to: "pages#fuel_calculator", as: :fuel_calculator
+  get "simulador-crecimiento-b2b", to: "pages#growth_simulator", as: :growth_simulator
+  get "calculadora-inversion-ads", to: "pages#ads_calculator", as: :ads_calculator
 
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 

@@ -1,0 +1,186 @@
+<!-- Header / Hero del Blog -->
+<section class="blog-hero-section py-5 bg-black text-white position-relative overflow-hidden">
+  <div class="container py-5 text-center">
+    <span class="badge hero-badge text-uppercase mb-3 px-3 py-2 rounded-pill fw-semibold">
+      PymIA Insights & Tendencias
+    </span>
+    <h1 class="display-3 fw-bold text-white mb-3">
+      Conocimiento estratégico para la <span class="text-gradient">era de la Inteligencia Artificial</span>
+    </h1>
+    <p class="fs-5 text-secondary max-w-680 mx-auto mb-0">
+      Análisis, guías y tendencias sobre SEO, GEO (Generative Engine Optimization), automatización de CRM y crecimiento B2B.
+    </p>
+  </div>
+</section>
+
+<!-- Sección Principal del Blog -->
+<section class="py-5 bg-black text-white border-top border-secondary-subtle">
+  <div class="container py-4">
+
+    <!-- 1. ARTÍCULO DESTACADO (Featured Post) -->
+    <div class="mb-5">
+      <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider d-block mb-3">Publicación Destacada</span>
+      <article class="blog-featured-card rounded-4 p-4 p-lg-5 bg-dark border border-secondary-subtle">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-7">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill fw-semibold">
+                IA & Posicionamiento
+              </span>
+              <span class="text-secondary small">Julio 1, 2026</span>
+            </div>
+            <h2 class="display-6 fw-bold text-white mb-3">
+              <%= link_to "La Inteligencia Artificial ya está decidiendo qué empresas crecen y cuáles desaparecen del radar digital", "#", class: "text-white text-decoration-none hover-gradient" %>
+            </h2>
+            <p class="text-secondary fs-5 lh-base mb-4">
+              Durante más de veinte años, las empresas compitieron por aparecer en los primeros resultados de Google. Hoy esa competencia está cambiando radicalmente. La IA ya no solo responde preguntas, sino que influye activamente en qué marcas se recomiendan y cuáles quedan invisibles.
+            </p>
+            <div class="d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-user-pen text-primary"></i>
+                <span class="small text-white-50">Equipo PymIA</span>
+              </div>
+              <%= link_to "#", class: "btn btn-outline-light rounded-pill px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2" do %>
+                <span>Leer artículo completo</span>
+                <i class="fa-solid fa-arrow-right small"></i>
+              <% end %>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="blog-img-container rounded-4 overflow-hidden shadow-lg border border-secondary-subtle">
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
+                   alt="Inteligencia Artificial y Posicionamiento Digital PymIA"
+                   class="img-fluid blog-card-img">
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- 2. REJILLA DE ARTÍCULOS RECIENTES -->
+    <div class="d-flex align-items-center justify-content-between mb-4">
+      <h3 class="h3 fw-bold text-white mb-0">Artículos Recientes</h3>
+      <div class="dropdown">
+        <button class="btn btn-outline-secondary dropdown-toggle rounded-pill text-white btn-sm px-3" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Todas las categorías
+        </button>
+        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+          <li><a class="dropdown-item" href="#">Todas</a></li>
+          <li><a class="dropdown-item" href="#">Inteligencia Artificial & GEO</a></li>
+          <li><a class="dropdown-item" href="#">CRM & Automatización</a></li>
+          <li><a class="dropdown-item" href="#">Estrategia B2B</a></li>
+          <li><a class="dropdown-item" href="#">Casos de Éxito</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+
+      <!-- Artículo 1: Nombres de usuario WhatsApp & CRM -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="blog-post-card h-100 rounded-4 p-4 bg-dark border border-secondary-subtle d-flex flex-column justify-content-between">
+          <div>
+            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+              <span class="badge bg-success-subtle text-success rounded-pill px-3 py-1 small">CRM & WhatsApp</span>
+              <span class="text-secondary small">Julio 2, 2026</span>
+            </div>
+            <h4 class="h5 fw-bold text-white mb-3">
+              <%= link_to "¿Tu marca está segura? Meta abre la reserva de nombres de usuario en WhatsApp y cambia las reglas del CRM", "#", class: "text-white text-decoration-none hover-gradient" %>
+            </h4>
+            <p class="text-secondary small lh-base mb-4">
+              Meta ha anunciado el despliegue global de nombres de usuario en WhatsApp. Analizamos cómo este cambio transforma la atención al cliente y la gestión de prospectos en el CRM comercial.
+            </p>
+          </div>
+          <div class="pt-3 border-top border-secondary-subtle d-flex justify-content-between align-items-center">
+            <span class="small text-white-50">Lectura: 4 min</span>
+            <i class="fa-solid fa-arrow-right text-secondary blog-arrow"></i>
+          </div>
+        </article>
+      </div>
+
+      <!-- Artículo 2: Estrategia Comercial, Marketing e IA -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="blog-post-card h-100 rounded-4 p-4 bg-dark border border-secondary-subtle d-flex flex-column justify-content-between">
+          <div>
+            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+              <span class="badge bg-info-subtle text-info rounded-pill px-3 py-1 small">Estrategia B2B</span>
+              <span class="text-secondary small">Julio 1, 2026</span>
+            </div>
+            <h4 class="h5 fw-bold text-white mb-3">
+              <%= link_to "Estrategia Comercial, Marketing Digital e IA para Empresas: Más de 30 años de evolución", "#", class: "text-white text-decoration-none hover-gradient" %>
+            </h4>
+            <p class="text-secondary small lh-base mb-4">
+              Cómo integrar la experiencia comercial tradicional con las nuevas tecnologías de automatización e Inteligencia Artificial para acelerar las ventas de tu empresa.
+            </p>
+          </div>
+          <div class="pt-3 border-top border-secondary-subtle d-flex justify-content-between align-items-center">
+            <span class="small text-white-50">Lectura: 6 min</span>
+            <i class="fa-solid fa-arrow-right text-secondary blog-arrow"></i>
+          </div>
+        </article>
+      </div>
+
+      <!-- Artículo 3: Caso Fumival -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="blog-post-card h-100 rounded-4 p-4 bg-dark border border-secondary-subtle d-flex flex-column justify-content-between">
+          <div>
+            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+              <span class="badge bg-warning-subtle text-warning rounded-pill px-3 py-1 small">Caso de Éxito</span>
+              <span class="text-secondary small">Junio 6, 2026</span>
+            </div>
+            <h4 class="h5 fw-bold text-white mb-3">
+              <%= link_to "Cómo Fumival fortaleció su posicionamiento digital y consolidó su presencia empresarial", "#", class: "text-white text-decoration-none hover-gradient" %>
+            </h4>
+            <p class="text-secondary small lh-base mb-4">
+              Estudio de caso sobre cómo una empresa fortaleció su autoridad de marca regional y captación de clientes mediante SEO estratégico y optimización multicanal.
+            </p>
+          </div>
+          <div class="pt-3 border-top border-secondary-subtle d-flex justify-content-between align-items-center">
+            <span class="small text-white-50">Lectura: 5 min</span>
+            <i class="fa-solid fa-arrow-right text-secondary blog-arrow"></i>
+          </div>
+        </article>
+      </div>
+
+      <!-- Artículo 4: Externalizar atracción de prospectos -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="blog-post-card h-100 rounded-4 p-4 bg-dark border border-secondary-subtle d-flex flex-column justify-content-between">
+          <div>
+            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+              <span class="badge bg-danger-subtle text-danger rounded-pill px-3 py-1 small">Generación de Leads</span>
+              <span class="text-secondary small">Mayo 20, 2026</span>
+            </div>
+            <h4 class="h5 fw-bold text-white mb-3">
+              <%= link_to "Externalizar el Servicio de Atracción de Prospectos: Un Enfoque Eficaz y Rentable", "#", class: "text-white text-decoration-none hover-gradient" %>
+            </h4>
+            <p class="text-secondary small lh-base mb-4">
+              Claves y ventajas competitivas de delegar la generación de reuniones de venta en equipos especializados de adquisición B2B.
+            </p>
+          </div>
+          <div class="pt-3 border-top border-secondary-subtle d-flex justify-content-between align-items-center">
+            <span class="small text-white-50">Lectura: 4 min</span>
+            <i class="fa-solid fa-arrow-right text-secondary blog-arrow"></i>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <!-- 3. BLOQUE DE SUSCRIPCIÓN A INSIGHTS -->
+    <div class="p-4 p-md-5 rounded-4 bg-dark border border-secondary-subtle text-center text-md-start">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-md-7">
+          <h3 class="h3 fw-bold text-white mb-2">Recibe nuestros análisis de IA & SEO B2B</h3>
+          <p class="text-secondary mb-0">Suscríbete para recibir mensualmente estrategias exclusivas sobre cómo posicionar tu empresa en buscadores e Inteligencia Artificial.</p>
+        </div>
+        <div class="col-12 col-md-5">
+          <form class="d-flex gap-2">
+            <input type="email" class="form-control bg-black text-white border-secondary-subtle rounded-pill px-3 py-2" placeholder="tu.correo@empresa.com" required>
+            <button type="submit" class="btn btn-light rounded-pill px-4 fw-bold">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>

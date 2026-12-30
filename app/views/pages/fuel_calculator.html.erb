@@ -1,0 +1,223 @@
+<!-- Header de la Herramienta -->
+<section class="fuel-calc-hero py-5 bg-black text-white position-relative overflow-hidden border-bottom border-secondary-subtle">
+  <div class="container py-5 text-center">
+    <span class="badge hero-badge text-uppercase mb-3 px-3 py-2 rounded-pill fw-semibold">
+      Herramienta de Inteligencia Operacional — Sinergy Cloud & PymIA
+    </span>
+    <h1 class="display-4 fw-bold text-white mb-3">
+      Calculadora de Pérdida y Ahorro en <span class="text-gradient">Diésel & Flotas</span>
+    </h1>
+    <p class="fs-5 text-secondary max-w-680 mx-auto mb-0">
+      Estima en tiempo real el capital mensual en riesgo por ralentí invisible, mermas operacionales y conducción ineficiente en faenas industriales.
+    </p>
+  </div>
+</section>
+
+<!-- Sección Interactiva con Stimulus JS -->
+<section class="py-5 bg-black text-white" data-controller="fuel-calculator">
+  <div class="container py-3">
+    <div class="row g-4 g-lg-5">
+
+      <!-- COLUMNA IZQUIERDA: Inputs de Configuración -->
+      <div class="col-12 col-lg-6">
+        <div class="p-4 p-md-5 rounded-4 bg-dark border border-secondary-subtle shadow-lg">
+
+          <div class="d-flex align-items-center gap-3 mb-4 pb-3 border-bottom border-secondary-subtle">
+            <div class="rounded-circle bg-primary bg-opacity-10 p-3 text-primary fs-4">
+              <i class="fa-solid fa-sliders"></i>
+            </div>
+            <div>
+              <h2 class="h4 fw-bold text-white mb-0">Configura el escenario operativo</h2>
+              <span class="small text-secondary">Ajusta los parámetros para un cálculo dinámico</span>
+            </div>
+          </div>
+
+          <form onsubmit="event.preventDefault();">
+
+            <!-- 1. Slider de Vehículos -->
+            <div class="mb-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <label for="fleet-size" class="form-label text-white fw-semibold mb-0">
+                  Vehículos o maquinaria pesada en faena:
+                </label>
+                <span class="badge bg-primary fs-6 px-3 py-1 rounded-pill" data-fuel-calculator-target="fleetSizeVal">35 unidades</span>
+              </div>
+              <input type="range"
+                     class="form-range custom-range"
+                     id="fleet-size"
+                     min="1"
+                     max="500"
+                     value="35"
+                     data-fuel-calculator-target="fleetSize"
+                     data-action="input->fuel-calculator#calculate">
+              <div class="d-flex justify-content-between text-secondary extra-small">
+                <span>1 unidad</span>
+                <span>500 unidades</span>
+              </div>
+            </div>
+
+            <!-- 2. Gasto Mensual -->
+            <div class="mb-4">
+              <label for="monthly-spend" class="form-label text-white fw-semibold mb-1">
+                Gasto mensual neto actual en diésel (CLP):
+              </label>
+              <div class="input-group">
+                <span class="input-group-text bg-black border-secondary-subtle text-secondary">$</span>
+                <input type="number"
+                       class="form-control bg-black text-white border-secondary-subtle py-2"
+                       id="monthly-spend"
+                       value="18500000"
+                       step="500000"
+                       data-fuel-calculator-target="monthlySpend"
+                       data-action="input->fuel-calculator#calculate">
+              </div>
+              <span class="form-text text-secondary extra-small">Ejemplo: 18500000.</span>
+            </div>
+
+            <!-- 3. Segmento Industrial -->
+            <div class="mb-4">
+              <label for="industry-segment" class="form-label text-white fw-semibold mb-2">
+                Segmento industrial:
+              </label>
+              <select class="form-select bg-black text-white border-secondary-subtle py-2"
+                      id="industry-segment"
+                      data-fuel-calculator-target="industrySegment"
+                      data-action="change->fuel-calculator#calculate">
+                <option value="transporte" selected>Transporte Logístico</option>
+                <option value="construccion">Maquinaria y Construcción</option>
+                <option value="forestal">Operación Forestal</option>
+                <option value="agro">Agroindustria</option>
+              </select>
+            </div>
+
+            <!-- Referenciales -->
+            <div class="row g-2 pt-3 border-top border-secondary-subtle text-center">
+              <div class="col-4">
+                <div class="p-2 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Ralentí ref.</span>
+                  <strong class="text-primary small" data-fuel-calculator-target="ralentiRef">2.5 h/día</strong>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-2 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Operación</span>
+                  <strong class="text-white small">22 días/mes</strong>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-2 rounded bg-black border border-secondary-subtle">
+                  <span class="d-block extra-small text-secondary">Diésel ref.</span>
+                  <strong class="text-white small">$1.050 /L</strong>
+                </div>
+              </div>
+            </div>
+
+          </form>
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA: Resultados Ejecutivos -->
+      <div class="col-12 col-lg-6">
+        <div class="p-4 p-md-5 rounded-4 bg-dark border border-secondary-subtle shadow-lg h-100 d-flex flex-column justify-content-between">
+
+          <div>
+            <div class="d-flex align-items-center justify-content-between mb-4 pb-3 border-bottom border-secondary-subtle">
+              <div>
+                <span class="text-gradient fw-bold text-uppercase fs-6 tracking-wider d-block">Resultados Ejecutivos</span>
+                <h3 class="h4 fw-bold text-white mb-0" data-fuel-calculator-target="segmentTitle">Segmento: Transporte Logístico</h3>
+              </div>
+              <span class="badge bg-success-subtle text-success px-3 py-2 rounded-pill">Sinergy Cloud IoT</span>
+            </div>
+
+            <!-- Totales Destacados -->
+            <div class="row g-3 mb-4">
+              <div class="col-12">
+                <div class="p-4 rounded-4 bg-black border border-danger border-opacity-25 text-start">
+                  <span class="text-secondary small text-uppercase tracking-wider d-block mb-1">Total Capital en Riesgo Operacional</span>
+                  <div class="display-5 fw-bold text-danger mb-1" data-fuel-calculator-target="totalRisk">$0</div>
+                  <span class="extra-small text-secondary">Suma de ineficiencias mensuales por ralentí, mermas y conducción.</span>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="p-3 rounded-4 bg-black border border-success border-opacity-25">
+                  <span class="text-secondary extra-small text-uppercase d-block mb-1">Ahorro Mensual Potencial</span>
+                  <div class="h3 fw-bold text-success mb-0" data-fuel-calculator-target="monthlySavings">$0</div>
+                  <span class="extra-small text-white-50">Mitigación ~80% con IoT</span>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="p-3 rounded-4 bg-black border border-primary border-opacity-25">
+                  <span class="text-secondary extra-small text-uppercase d-block mb-1">ROI Anualizado Estimado</span>
+                  <div class="h3 fw-bold text-primary mb-0" data-fuel-calculator-target="annualRoi">$0</div>
+                  <span class="extra-small text-white-50">Ahorro potencial x 12 meses</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Desglose de Ineficiencias con Barras Dinámicas -->
+            <h4 class="h6 fw-bold text-white text-uppercase tracking-wider mb-3">Desglose Avanzado de Ineficiencias</h4>
+
+            <div class="d-flex flex-column gap-3 mb-4">
+              <div>
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="text-secondary"><i class="fa-solid fa-clock text-warning me-2"></i>Ralentí Invisible (Motor encendido)</span>
+                  <strong class="text-white" data-fuel-calculator-target="ralentiLoss">$0</strong>
+                </div>
+                <div class="progress bg-black" style="height: 6px;">
+                  <div class="progress-bar bg-warning" data-fuel-calculator-target="ralentiBar" style="width: 70%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="text-secondary"><i class="fa-solid fa-triangle-exclamation text-danger me-2"></i>Mermas y Fraude Operacional</span>
+                  <strong class="text-white" data-fuel-calculator-target="shrinkLoss">$0</strong>
+                </div>
+                <div class="progress bg-black" style="height: 6px;">
+                  <div class="progress-bar bg-danger" data-fuel-calculator-target="shrinkBar" style="width: 20%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="text-secondary"><i class="fa-solid fa-gauge-high text-info me-2"></i>Conducción Ineficiente</span>
+                  <strong class="text-white" data-fuel-calculator-target="drivingLoss">$0</strong>
+                </div>
+                <div class="progress bg-black" style="height: 6px;">
+                  <div class="progress-bar bg-info" data-fuel-calculator-target="drivingBar" style="width: 10%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Captación / Lead Magnet -->
+          <div class="p-4 rounded-4 bg-black border border-secondary-subtle text-start mt-3">
+            <h5 class="h6 fw-bold text-white mb-2">Desbloquear Informe Técnico y Auditoría de Ingeniería</h5>
+            <p class="extra-small text-secondary mb-3">Recibe la estimación detallada de recuperación operacional (Sur de Chile | Flotas & IoT).</p>
+
+            <form class="row g-2">
+              <div class="col-12 col-md-4">
+                <input type="text" class="form-control form-control-sm bg-dark text-white border-secondary-subtle" placeholder="Tu Nombre" required>
+              </div>
+              <div class="col-12 col-md-4">
+                <input type="email" class="form-control form-control-sm bg-dark text-white border-secondary-subtle" placeholder="Correo Corporativo" required>
+              </div>
+              <div class="col-12 col-md-4">
+                <input type="tel" class="form-control form-control-sm bg-dark text-white border-secondary-subtle" placeholder="Teléfono" required>
+              </div>
+              <div class="col-12 mt-2">
+                <button type="submit" class="btn btn-primary btn-sm w-100 fw-bold rounded-pill">
+                  Solicitar Auditoría de Ingeniería
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

@@ -1,0 +1,78 @@
+// ==========================================================================
+// Estilos para la vista de Blog & Insights (PymIA)
+// ==========================================================================
+
+// Header principal del Blog
+.blog-hero-section {
+  position: relative;
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+  background: radial-gradient(circle at 50% 20%, rgba(13, 110, 253, 0.15) 0%, rgba(0, 0, 0, 1) 75%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+// Tarjeta del Artículo Destacado
+.blog-featured-card {
+  background: linear-gradient(145deg, #0d0f17 0%, #121624 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease;
+
+  &:hover {
+    border-color: rgba(32, 201, 151, 0.35) !important;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+
+    .blog-card-img {
+      transform: scale(1.04);
+    }
+  }
+}
+
+// Contenedor de la imagen del artículo destacado
+.blog-img-container {
+  height: 280px;
+  background-color: #000;
+
+  @media (min-width: 992px) {
+    height: 320px;
+  }
+}
+
+.blog-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+// Tarjetas individuales de la rejilla de artículos
+.blog-post-card {
+  background-color: #0d0f17 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+  .blog-arrow {
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+
+  &:hover {
+    transform: translateY(-6px);
+    border-color: rgba(13, 110, 253, 0.4) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+
+    .hover-gradient {
+      background: linear-gradient(90deg, #20c997, #0d6efd);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .blog-arrow {
+      transform: translateX(4px);
+      color: #20c997 !important;
+    }
+  }
+}
+
+// Efecto hover sutil para títulos
+.hover-gradient {
+  transition: color 0.2s ease;
+}

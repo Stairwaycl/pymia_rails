@@ -1,0 +1,18 @@
+// ==========================================================================
+// Estilos para la Calculadora de Inversión de Pauta B2B (PymIA)
+// ==========================================================================
+
+.ads-calc-hero {
+  background: radial-gradient(circle at 50% 20%, rgba(255, 193, 7, 0.12) 0%, rgba(0, 0, 0, 1) 75%);
+}
+
+.custom-range-warning {
+  height: 8px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+
+  &::-webkit-slider-thumb {
+    background: #ffc107;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.5);
+  }
+}
